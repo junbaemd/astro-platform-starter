@@ -1,0 +1,148 @@
+---
+import type { TopicCopy } from "../../data/topics";
+
+interface Props {
+  copy: TopicCopy;
+}
+
+const { copy } = Astro.props;
+---
+
+<div class="read-progress" data-progress aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href={copy.homeHref}>
+      <span class="brand-name">{copy.brandName}</span>
+      <span class="brand-role">{copy.brandRole}</span>
+    </a>
+    <div class="nav-cluster">
+      <nav class="site-nav" aria-label={copy.navAria}>
+        <ul>
+          <li>
+            <a href={copy.homeHref}>{copy.homeLabel}</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="lang-switch" aria-label={copy.languageAria}>
+        <a
+          href={copy.languageSwitchEnHref}
+          aria-current={copy.locale === "en" ? "true" : undefined}>EN</a
+        >
+        <a
+          href={copy.languageSwitchKoHref}
+          aria-current={copy.locale === "ko" ? "true" : undefined}>한국어</a
+        >
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <article class="topic-page">
+    <section class="topic-hero">
+      <div class="page-inner">
+        <nav class="breadcrumb" aria-label={copy.breadcrumbAria}>
+          <ol>
+            <li><a href={copy.homeHref}>{copy.breadcrumbHome}</a></li>
+            <li aria-current="page">{copy.breadcrumbCurrent}</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">{copy.eyebrow}</p>
+        <h1>
+          {copy.heading}
+          <em>{copy.headingAlt}</em>
+        </h1>
+        <p class="hero-lead">{copy.lead}</p>
+      </div>
+    </section>
+
+    <section class="section section-ivory">
+      <div class="page-inner topic-copy">
+        <h2>{copy.overviewTitle}</h2>
+        {copy.overview.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    </section>
+
+    <section class="section section-stone">
+      <div class="page-inner topic-split">
+        <div>
+          <h2>{copy.scopeTitle}</h2>
+          <ul class="topic-list">
+            {copy.scope.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+        <div>
+          <h2>{copy.principlesTitle}</h2>
+          <ul class="topic-list">
+            {copy.principles.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ivory">
+      <div class="page-inner topic-copy">
+        <h2>{copy.focusTitle}</h2>
+        {copy.focus.map((paragraph) => <p>{paragraph}</p>)}
+        <h3>{copy.citationsTitle}</h3>
+        <ol class="citation-rows">
+          {
+            copy.citations.map((item) => (
+              <li>
+                <h4>{item.title}</h4>
+                <p>{item.meta}</p>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-stone" id="faq">
+      <div class="page-inner faq-wrap">
+        <h2>{copy.faqTitle}</h2>
+        <p class="disclaimer">{copy.faqDisclaimer}</p>
+        <div class="faq-list">
+          {
+            copy.faqs.map((item) => (
+              <details class="faq-item">
+                <summary>{item.question}</summary>
+                <p>{item.answer}</p>
+              </details>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ivory">
+      <div class="page-inner">
+        <h2>{copy.relatedTitle}</h2>
+        <ul class="related-topics">
+          {
+            copy.related.map((item) => (
+              <li>
+                <a href={item.href}>{item.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>{copy.footerNote}</p>
+    <p>{copy.footerContact}</p>
+    <p>
+      <a href={copy.homeHref}>{copy.homeLabel}</a>
+      {" · "}
+      <a href="/llms.txt">llms.txt</a>
+    </p>
+  </div>
+</footer>
+
+<script is:inline src="/js/profile.js" defer></script>

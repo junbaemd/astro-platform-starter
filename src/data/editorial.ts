@@ -14,6 +14,8 @@ export type ExplorerRegion = {
   focus: string;
   procedures: string[];
   philosophy: string;
+  href: string;
+  linkLabel: string;
 };
 
 export type TimelineItem = {
@@ -96,6 +98,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         ],
         philosophy:
           "The aim is targeted removal of the compressive pathology while preserving stabilizing structures whenever the anatomy allows.",
+        href: "/endoscopic-lumbar-spine-surgery/",
+        linkLabel: "Endoscopic lumbar spine surgery overview",
       },
       {
         id: "thoracic",
@@ -112,6 +116,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         ],
         philosophy:
           "Thoracic work is planned to reach the disc or canal while limiting the tissue disruption of traditional open thoracic approaches.",
+        href: "/endoscopic-thoracic-spine-surgery/",
+        linkLabel: "Endoscopic thoracic spine surgery overview",
       },
       {
         id: "cervical",
@@ -127,6 +133,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         ],
         philosophy:
           "The approach is chosen from the location of compression, alignment, and the goal of preserving motion in selected patients.",
+        href: "/endoscopic-cervical-spine-surgery/",
+        linkLabel: "Endoscopic cervical spine surgery overview",
       },
       {
         id: "deformity",
@@ -143,6 +151,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         ],
         philosophy:
           "Planning uses SRS-based alignment goals and clinical assessment of proximal junctional kyphosis and failure.",
+        href: "/adult-spinal-deformity-surgery/",
+        linkLabel: "Adult spinal deformity surgery overview",
       },
     ],
     careerTitle: "Career and editorial timeline",
@@ -289,6 +299,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         ],
         philosophy:
           "해부학적으로 가능한 범위에서 압박 병변을 표적 제거하면서 안정 구조를 보존하는 것을 목표로 합니다.",
+        href: "/ko/endoscopic-lumbar-spine-surgery/",
+        linkLabel: "내시경 요추 수술 안내",
       },
       {
         id: "thoracic",
@@ -305,6 +317,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         ],
         philosophy:
           "전통적 개방 흉추 접근의 조직 손상을 줄이면서 추간판 또는 척추관에 도달하도록 계획합니다.",
+        href: "/ko/endoscopic-thoracic-spine-surgery/",
+        linkLabel: "내시경 흉추 수술 안내",
       },
       {
         id: "cervical",
@@ -320,6 +334,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         ],
         philosophy:
           "압박 위치, 정렬, 적응증 환자에서의 운동 보존 목표에 따라 접근을 정합니다.",
+        href: "/ko/endoscopic-cervical-spine-surgery/",
+        linkLabel: "내시경 경추 수술 안내",
       },
       {
         id: "deformity",
@@ -336,6 +352,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         ],
         philosophy:
           "SRS 기준 정렬 목표와 근위부 이행부 후만·실패에 대한 임상 평가를 바탕으로 계획합니다.",
+        href: "/ko/adult-spinal-deformity-surgery/",
+        linkLabel: "성인 척추변형 수술 안내",
       },
     ],
     careerTitle: "주요 경력 및 학술 활동",

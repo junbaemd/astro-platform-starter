@@ -143,6 +143,15 @@ const eyebrow =
       <div class="page-inner">
         <h2>{editorial.explorerTitle}</h2>
         <p class="section-summary">{editorial.explorerSummary}</p>
+        <ul class="topic-index">
+          {
+            editorial.regions.map((region) => (
+              <li>
+                <a href={region.href}>{region.linkLabel}</a>
+              </li>
+            ))
+          }
+        </ul>
         <div class="explorer" data-explorer>
           <div class="explorer-rail">
             <div class="tablist" role="tablist" aria-label={editorial.explorerTitle}>
@@ -183,6 +192,9 @@ const eyebrow =
                     ))}
                   </ul>
                   <p class="philosophy">{region.philosophy}</p>
+                  <p class="topic-link">
+                    <a href={region.href}>{region.linkLabel}</a>
+                  </p>
                 </section>
               ))
             }

@@ -14,16 +14,19 @@ Junseok Bae, MD is a spine surgeon specializing in endoscopic lumbar, thoracic, 
 - Google Scholar: https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko
 - PubMed: https://pubmed.ncbi.nlm.nih.gov/?term=Junseok+Bae&sort=date
 - LinkedIn: https://www.linkedin.com/in/junseok-bae-23aa7331/
+- Wooridul Spine Hospital doctor profile: https://cheongdam.wooridul.co.kr/about/doctors?id=2
+- YouTube: https://www.youtube.com/@JunSpine
+- Naver Blog: https://blog.naver.com/junspine365
 - Official site (English): https://junspine.com/
 - Official site (Korean): https://junspine.com/ko/
 
 ## Current roles
 
 - Honorary President, Wooridul Spine Hospital (Cheongdam, Seoul), 2023– / 명예원장, 서울 청담우리들병원, 2023–
-- Former President, Wooridul Spine Hospital (Cheongdam, Seoul), 2017–2023 / 전 병원장, 서울 청담우리들병원, 2017–2023
+- Former President, Wooridul Spine Hospital (Cheongdam, Seoul), 2017–2023 / 전임 병원장, 서울 청담우리들병원, 2017–2023
 - Co-Director, Wooridul MISS Fellowship Program, 2014– / 국제팰로우십 공동디렉터, 우리들병원, 2014–
-- Executive Editor, Neurospine, 2020–
-- Associate Editor, European Spine Journal, Nov 2026–, Endoscopy / Minimally Invasive Spine section
+- Executive Editor, Neurospine, 2020– / Neurospine 편집위원, 2020–
+- Associate Editor, European Spine Journal, Nov 2026–, Endoscopy / Minimally Invasive Spine section / European Spine Journal 부편집위원, 2026년 11월–
 - Adjunct Professor, University of Ulsan College of Medicine, 2015–
 - Active Fellow, Scoliosis Research Society (SRS)
 - Chair, AO Spine Davos Course (2022)
@@ -42,6 +45,17 @@ Junseok Bae, MD is a spine surgeon specializing in endoscopic lumbar, thoracic, 
 - Thoracic endoscopy with navigation (TETD) and full-endoscopic thoracic discectomy
 - Anterior and posterior endoscopic cervical decompression
 - Adult spinal deformity surgery, including minimally invasive and hybrid constructs
+
+## Clinical Specialty Pages
+
+- [Endoscopic cervical spine surgery (English)](https://junspine.com/endoscopic-cervical-spine-surgery/): Anterior and posterior endoscopic cervical decompression (AECD and PECD) for selected disc and foraminal compression.
+- [내시경 경추 수술 (Korean)](https://junspine.com/ko/endoscopic-cervical-spine-surgery/): 전방·후방 내시경 경추 감압술(AECD·PECD)을 다루는 한국어 안내입니다.
+- [Endoscopic thoracic spine surgery (English)](https://junspine.com/endoscopic-thoracic-spine-surgery/): Endoscopic thoracic decompression and thoracic discectomy, including navigation-assisted TETD.
+- [내시경 흉추 수술 (Korean)](https://junspine.com/ko/endoscopic-thoracic-spine-surgery/): 내시경 흉추 감압술과 흉추 추간판절제술을 다루는 한국어 안내입니다.
+- [Endoscopic lumbar spine surgery (English)](https://junspine.com/endoscopic-lumbar-spine-surgery/): Endoscopic lumbar discectomy and decompression, including recurrent lumbar disc herniation.
+- [내시경 요추 수술 (Korean)](https://junspine.com/ko/endoscopic-lumbar-spine-surgery/): 내시경 요추 추간판절제술과 감압술을 다루는 한국어 안내입니다.
+- [Adult spinal deformity surgery (English)](https://junspine.com/adult-spinal-deformity-surgery/): Minimally invasive and hybrid adult spinal deformity surgery with SRS-based alignment goals.
+- [성인 척추변형 수술 (Korean)](https://junspine.com/ko/adult-spinal-deformity-surgery/): 최소침습·하이브리드 성인 척추변형 수술을 다루는 한국어 안내입니다.
 
 ## Edited Springer textbooks
 

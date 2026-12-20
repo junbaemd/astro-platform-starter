@@ -296,6 +296,91 @@ h1 em {
 .explorer-panel h3 { margin: 0.3rem 0 0.7rem; font-size: 2rem; }
 .explorer-panel ul { padding-left: 1.1rem; }
 .philosophy { color: #4d584c; }
+.topic-index {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0 0 1.6rem;
+  padding: 0;
+  list-style: none;
+}
+.topic-index a,
+.topic-link a,
+.related-topics a {
+  color: inherit;
+}
+.topic-link { margin: 0.9rem 0 0; }
+.topic-hero {
+  color: #f7f3ea;
+  background:
+    radial-gradient(circle at 78% 18%, rgba(196, 165, 116, 0.16), transparent 28%),
+    linear-gradient(180deg, var(--navy), var(--navy-2));
+  padding: 2.4rem 0 2.8rem;
+}
+.topic-hero h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); }
+.breadcrumb { margin: 0 0 1.4rem; }
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #c5d0de;
+  font-size: 0.88rem;
+}
+.breadcrumb li + li::before {
+  content: "/";
+  margin-right: 0.7rem;
+  color: #8a7350;
+}
+.breadcrumb a { color: #f7f3ea; }
+.topic-copy p,
+.topic-list { max-width: 46rem; }
+.topic-copy h3 {
+  margin: 2rem 0 0.8rem;
+  font-size: 1.5rem;
+}
+.topic-split {
+  display: grid;
+  gap: 2rem;
+}
+.topic-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.topic-list li {
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+}
+.citation-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.citation-rows li {
+  padding: 0.95rem 0;
+  border-top: 1px solid var(--line);
+}
+.citation-rows h4 {
+  margin: 0 0 0.25rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 550;
+  line-height: 1.3;
+}
+.citation-rows p { margin: 0; color: var(--muted); }
+.related-topics {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.related-topics li {
+  padding: 0.95rem 0;
+  border-top: 1px solid var(--line);
+}
 
 .career-sticky { align-self: start; }
 .badge-row li {
@@ -398,7 +483,7 @@ h1 em {
 .site-footer a { color: #f7f3ea; }
 
 @media (min-width: 900px) {
-  .hero-grid, .about-grid, .career-grid, .explorer {
+  .hero-grid, .about-grid, .career-grid, .explorer, .topic-split {
     grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
   }
   .impact-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -452,6 +537,7 @@ html[lang="ko"] h1,
 html[lang="ko"] h2,
 html[lang="ko"] h3,
 html[lang="ko"] .brand-name,
-html[lang="ko"] .faq-item summary {
+html[lang="ko"] .faq-item summary,
+html[lang="ko"] .citation-rows h4 {
   font-family: "Noto Serif KR", var(--serif);
 }

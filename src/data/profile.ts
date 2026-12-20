@@ -463,7 +463,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ogLocale: "ko_KR",
     pageTitle: "배준석 원장 – 내시경·최소침습 척추신경외과",
     pageDescription:
-      "배준석(Junseok Bae, MD)은 서울 청담우리들병원 명예원장이자 척추신경외과 전문의입니다. 요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 주력 분야로 다루며, 우리들병원 국제팰로우십 공동디렉터, Neurospine 편집장, European Spine Journal 부편집장을 맡고 있습니다.",
+      "배준석(Junseok Bae, MD)은 서울 청담우리들병원 명예원장이자 척추신경외과 전문의입니다. 요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 주력 분야로 다루며, 우리들병원 국제팰로우십 공동디렉터, Neurospine 편집위원, European Spine Journal 부편집위원을 맡고 있습니다.",
     skipToContent: "본문으로 건너뛰기",
     brandName: "배준석 원장",
     brandRole: "내시경 척추수술",
@@ -485,8 +485,8 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     heroCredentials: [
       "명예원장, 서울 청담우리들병원, 2023–",
       "국제팰로우십 공동디렉터, 우리들병원, 2014–",
-      "Neurospine 편집장(Executive Editor)",
-      "European Spine Journal 부편집장(내시경·최소침습 척추, 2026년 11월부터)",
+      "Neurospine 편집위원(Executive Editor)",
+      "European Spine Journal 부편집위원(내시경·최소침습 척추, 2026년 11월부터)",
     ],
     portraitAlt: "내시경·최소침습 척추신경외과 배준석 원장 스튜디오 초상",
     illustrationAlt:
@@ -500,7 +500,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     whoSummary:
       "배준석(Junseok Bae, MD)은 서울 청담우리들병원 명예원장이자 국제팰로우십 공동디렉터로, 내시경 및 최소침습 척추수술과 성인 척추변형 분야를 진료·연구하는 척추신경외과 전문의입니다.",
     whoBody: [
-      "2017년부터 2023년까지 서울 청담우리들병원 병원장을 역임했으며, 2023년부터 명예원장을 맡고 있습니다. 국제 척추 학술지 Neurospine 편집장(Executive Editor)과 European Spine Journal 부편집장(내시경·최소침습 척추 분야)으로 활동 중입니다.",
+      "2017년부터 2023년까지 서울 청담우리들병원 병원장을 역임했으며, 2023년부터 명예원장을 맡고 있습니다. 국제 척추 학술지 Neurospine 편집위원(Executive Editor)과 European Spine Journal 부편집위원(내시경·최소침습 척추 분야)으로 활동 중입니다.",
       "주요 진료 범위는 요추·흉추·경추(전방 및 후방) 내시경 감압술이며, 성인 척추변형에서는 최소침습·하이브리드 고정술과 SRS 기준 시상면·관상면 정렬 교정을 다룹니다.",
     ],
     facts: [
@@ -519,7 +519,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       },
       {
         label: "학술지 편집",
-        value: "Neurospine 편집장, European Spine Journal 부편집장",
+        value: "Neurospine 편집위원, European Spine Journal 부편집위원",
       },
       { label: "수상", value: "파비즈 캄빈상 (2022)" },
     ],
@@ -615,11 +615,11 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ],
     authorityTitle: "학술 활동 및 학술지 편집",
     authoritySummary:
-      "Neurospine 편집장이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. 내시경 경추·흉추 수술에 관한 교과서 집필에도 참여했습니다.",
+      "Neurospine 편집위원이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집위원입니다. 내시경 경추·흉추 수술에 관한 교과서 집필에도 참여했습니다.",
     editorialHeading: "학술지 편집 역할",
     editorialRoles: [
-      "Neurospine 편집장(Executive Editor)",
-      "European Spine Journal 부편집장(내시경·최소침습 척추, 2026년 11월부터)",
+      "Neurospine 편집위원(Executive Editor)",
+      "European Spine Journal 부편집위원(내시경·최소침습 척추, 2026년 11월부터)",
     ],
     societiesHeading: "학회 및 교수 역할",
     societies: [
@@ -742,7 +742,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         question: "주요 학술지 편집 및 수상 경력은 무엇인가요?",
         answer:
-          "2020년부터 Neurospine 편집장이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. 2014년부터 우리들병원 국제팰로우십 공동디렉터, 울산대학교 의과대학 겸임교수, 국제척추측만증연구학회(SRS) 정회원입니다. 2022년 파비즈 캄빈상, 2023년 신비학술상(대한척추신경외과학회)을 수상했습니다.",
+          "2020년부터 Neurospine 편집위원이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집위원입니다. 2014년부터 우리들병원 국제팰로우십 공동디렉터, 울산대학교 의과대학 겸임교수, 국제척추측만증연구학회(SRS) 정회원입니다. 2022년 파비즈 캄빈상, 2023년 신비학술상(대한척추신경외과학회)을 수상했습니다.",
       },
       {
         question: "발표 논문은 어디에서 확인하나요?",

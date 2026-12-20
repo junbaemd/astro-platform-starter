@@ -32,6 +32,8 @@ export type EditorialCopy = {
   marquee: string[];
   marqueePause: string;
   marqueePlay: string;
+  marqueePauseAria: string;
+  marqueePlayAria: string;
   explorerTitle: string;
   explorerSummary: string;
   regions: ExplorerRegion[];
@@ -73,6 +75,8 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     ],
     marqueePause: "Pause affiliation ticker",
     marqueePlay: "Play affiliation ticker",
+    marqueePauseAria: "Pause affiliation ticker",
+    marqueePlayAria: "Play affiliation ticker",
     explorerTitle: "Endoscopic spine surgery specialties",
     explorerSummary:
       "Dr. Junseok Bae specializes in endoscopic lumbar, thoracic, and cervical decompression, minimally invasive spine surgery, and adult spinal deformity surgery.",
@@ -247,7 +251,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     impact: [
       { value: 72, label: "국제 학술 논문" },
       { value: 5, label: "Springer 영문 교과서 편저, 2020–2026" },
-      { value: 16, label: "교과서 집필 챕터" },
+      { value: 16, label: "교과서 장 집필" },
       { value: 2022, label: "파비즈 캄빈상" },
     ],
     marquee: [
@@ -262,11 +266,13 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
       "UCSF Visiting Scholar",
       "울산대학교",
     ],
-    marqueePause: "소속 자막 일시정지",
-    marqueePlay: "소속 자막 재생",
+    marqueePause: "일시정지",
+    marqueePlay: "재생",
+    marqueePauseAria: "소속 목록 자동 스크롤 일시정지",
+    marqueePlayAria: "소속 목록 자동 스크롤 재생",
     explorerTitle: "내시경 척추수술 전문 분야",
     explorerSummary:
-      "배준석 원장은 요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 전문으로 합니다.",
+      "요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 주력 분야로 다룬다.",
     regions: [
       {
         id: "lumbar",
@@ -274,15 +280,15 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         tab: "요추",
         title: "요추 내시경",
         focus:
-          "요추 진료는 내시경 추간판절제, 협착 감압, 재발성 추간판 탈출을 조직 손상을 줄이는 방향으로 다룹니다.",
+          "요추 진료는 내시경 추간판절제술, 협착 감압, 재발성 추간판 탈출증을 조직 손상을 줄이는 방향으로 다룬다.",
         procedures: [
           "내시경 요추 추간판절제술(TELD 포함)",
-          "척추관 협착에 대한 내시경 요추 감압술",
-          "재발성 요추 추간판 탈출 치료",
+          "척추관 협착증에 대한 내시경 요추 감압술",
+          "재발성 요추 추간판 탈출증 치료",
           "유합이 필요한 경우의 경추간공 내시경 요추 접근(TELF 포함)",
         ],
         philosophy:
-          "해부학적으로 가능한 범위에서 압박 병변을 표적 제거하면서 안정 구조를 보존하는 것을 목표로 합니다.",
+          "해부학적으로 가능한 범위에서 압박 병변을 표적 제거하면서 안정 구조를 보존하는 것을 목표로 한다.",
       },
       {
         id: "thoracic",
@@ -290,15 +296,15 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         tab: "흉추",
         title: "흉추 내시경",
         focus:
-          "항법 보조 흉추 내시경(TETD)은 선택된 흉추 추간판 탈출과 척수증 감압에 사용됩니다.",
+          "내비게이션 보조 흉추 내시경(TETD)은 적응증에 해당하는 흉추 추간판 탈출증과 척수증 감압에 사용한다.",
         procedures: [
           "완전 내시경 흉추 추간판절제술",
-          "항법 보조 흉추 내시경(TETD)",
+          "내비게이션 보조 흉추 내시경(TETD)",
           "척수증에 대한 내시경 흉추 감압술",
-          "선택된 흉추 병변의 상관절돌기 경유 접근",
+          "적응증에 해당하는 흉추 병변의 상관절돌기 경유 접근",
         ],
         philosophy:
-          "전통적 개방 흉추 접근의 조직 손상을 줄이면서 추간판 또는 척추관에 도달하도록 계획합니다.",
+          "전통적 개방 흉추 접근의 조직 손상을 줄이면서 추간판 또는 척추관에 도달하도록 계획한다.",
       },
       {
         id: "cervical",
@@ -306,14 +312,14 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         tab: "경추",
         title: "경추 내시경",
         focus:
-          "운동 분절 보존이 적절한 선택된 추간판·추간공 병변에 전방 및 후방 내시경 경추 감압술을 적용합니다.",
+          "운동 분절 보존이 적절한 적응증의 추간판·추간공 병변에 전방 및 후방 내시경 경추 감압술을 적용한다.",
         procedures: [
           "전방 내시경 경추 감압술",
           "후방 내시경 경추 추간공 확장술 및 감압술",
           "신경근병증에 대한 운동 보존 경추 감압",
         ],
         philosophy:
-          "압박 위치, 정렬, 선택된 환자에서의 운동 보존 목표에 따라 접근을 선택합니다.",
+          "압박 위치, 정렬, 적응증 환자에서의 운동 보존 목표에 따라 접근을 정한다.",
       },
       {
         id: "deformity",
@@ -321,20 +327,20 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         tab: "성인 척추변형",
         title: "성인 척추변형",
         focus:
-          "성인 척추변형에서는 선택된 관상면·시상면 불균형에 최소침습·하이브리드 고정을 적용하고, PJK/PJF 위험을 층화해 계획합니다.",
+          "성인 척추변형에서는 병변 특성에 맞춘 관상면·시상면 불균형에 최소침습·하이브리드 고정을 적용하고, PJK/PJF 위험을 층화해 계획한다.",
         procedures: [
           "최소침습 척추변형 수술",
           "중등도 시상면 불균형의 하이브리드 고정",
-          "선택된 최소침습 재건의 OLIF / DLIF",
-          "선택된 척추 재건에서의 인대 재건",
+          "병변 특성에 맞춘 최소침습 재건의 OLIF / DLIF",
+          "병변 특성에 맞춘 척추 재건에서의 인대 재건",
         ],
         philosophy:
-          "SRS 기준 정렬 목표와 근위부 이행부 후만·실패에 대한 임상 평가를 바탕으로 계획합니다.",
+          "SRS 기준 정렬 목표와 근위부 이행부 후만·실패에 대한 임상 평가를 바탕으로 계획한다.",
       },
     ],
-    careerTitle: "경력 및 편집 연표",
+    careerTitle: "주요 경력 및 학술 활동",
     careerSummary:
-      "병원 리더십, 팰로우십 교육, 방문 연구, 학술지 편집 이력을 시간 순으로 정리했습니다.",
+      "병원 보직, 팰로우십 교육, 방문 연구, 학술지 편집 이력을 시간 순으로 정리했다.",
     timeline: [
       { year: "2014", title: "국제팰로우십 공동디렉터, 우리들병원" },
       { year: "2015", title: "UCSF 방문학자(연구 팰로우십)" },
@@ -345,12 +351,13 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
       { year: "2022", title: "AO Spine Davos Course 좌장 · 파비즈 캄빈상" },
       {
         year: "2023–",
-        title: "명예원장, 서울 청담우리들병원 · 신비상(KSNS)",
+        title:
+          "명예원장, 서울 청담우리들병원 · 신비학술상 (대한척추신경외과학회)",
       },
       { year: "2026–", title: "European Spine Journal 부편집장" },
     ],
     badges: [
-      "Active Fellow, Scoliosis Research Society (SRS)",
+      "국제척추측만증연구학회(SRS) 정회원",
       "ORCID 0000-0003-0042-7242",
     ],
     textbooksTitle: "Springer 편저 교과서",
@@ -379,7 +386,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     ],
     papersTitle: "최근 주요 논문",
     papersIntro:
-      "2025–2026년 동료심사 논문 가운데 선별한 목록입니다. 2026년 10월 CV 기준 국제 학술 논문은 모두 72편입니다.",
+      "2025–2026년 국제 학술지 게재 논문 중 대표 연구를 선별했다. 국제 동료심사 논문 총 72편을 발표했다.",
     papers: [
       {
         year: "2026",
@@ -422,7 +429,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     honorsTitle: "주요 수상",
     honors: [
       "파비즈 캄빈상(PASMISS, 2022)",
-      "신비상(KSNS, 2023)",
+      "신비학술상 (대한척추신경외과학회, 2023)",
       "SMISS 최우수 논문상(2016)",
       "우리들병원 올해의 의사상(2018, 2019, 2020, 2022)",
     ],

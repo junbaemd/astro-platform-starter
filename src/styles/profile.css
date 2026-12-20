@@ -29,7 +29,7 @@ body {
   line-height: 1.7;
 }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 a { color: inherit; text-underline-offset: 0.18em; }
 
@@ -289,9 +289,6 @@ h1 em {
 .tab span { color: #8a7350; font-family: var(--serif); }
 .tab.is-active { color: #07111f; font-weight: 700; }
 
-.explorer-figure { margin: 0; }
-.explorer-figure img { width: min(100%, 420px); }
-
 .explorer-panel { padding: 0.2rem 0 1.4rem; }
 .explorer.is-enhanced .explorer-panel { display: none; }
 .explorer.is-enhanced .explorer-panel.is-active { display: block; }
@@ -352,7 +349,28 @@ h1 em {
 .section-ink a { color: #f0e2c8; }
 .honor-list { display: grid; gap: 0.4rem; padding: 0; }
 
-.faq-wrap { max-width: 860px; }
+.faq-layout {
+  display: grid;
+  gap: 1.6rem;
+}
+.faq-intro .section-summary,
+.faq-intro .disclaimer { max-width: 36rem; }
+.faq-figure {
+  margin: 1.5rem auto;
+  background: transparent;
+  border: 0;
+}
+.faq-figure picture,
+.faq-figure img {
+  display: block;
+  width: min(68%, 240px);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  margin-inline: auto;
+  background: transparent;
+  mix-blend-mode: multiply;
+}
 .faq-item { border-top: 1px solid var(--line); }
 .faq-item summary {
   cursor: pointer;
@@ -384,6 +402,23 @@ h1 em {
   }
   .impact-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .career-sticky { position: sticky; top: 6rem; }
+  .faq-layout {
+    grid-template-columns: minmax(240px, 0.82fr) minmax(0, 1.18fr);
+    gap: 2.4rem 3.4rem;
+    align-items: start;
+  }
+  .faq-intro {
+    position: sticky;
+    top: 6rem;
+  }
+  .faq-figure {
+    margin: 2.2rem 0 0;
+  }
+  .faq-figure picture,
+  .faq-figure img {
+    width: min(100%, 280px);
+    margin-inline: 0;
+  }
 }
 
 @media (max-width: 720px) {

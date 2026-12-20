@@ -160,17 +160,6 @@ const eyebrow =
                 ))
               }
             </div>
-            <figure class="explorer-figure">
-              <picture>
-                <source srcset="/images/spine-illustration.webp" type="image/webp" />
-                <img
-                  src="/images/spine-illustration.png"
-                  alt={copy.illustrationAlt}
-                  width="1254"
-                  height="1254"
-                />
-              </picture>
-            </figure>
           </div>
           <div class="explorer-panels">
             {
@@ -268,10 +257,23 @@ const eyebrow =
     </section>
 
     <section class="section section-ivory" id="faq">
-      <div class="page-inner faq-wrap">
-        <h2>{copy.faqTitle}</h2>
-        <p class="section-summary">{copy.faqSummary}</p>
-        <p class="disclaimer">{copy.faqDisclaimer}</p>
+      <div class="page-inner faq-layout">
+        <div class="faq-intro">
+          <h2>{copy.faqTitle}</h2>
+          <p class="section-summary">{copy.faqSummary}</p>
+          <p class="disclaimer">{copy.faqDisclaimer}</p>
+          <figure class="faq-figure">
+            <picture>
+              <source srcset="/images/spine-illustration.webp" type="image/webp" />
+              <img
+                src="/images/spine-illustration.png"
+                alt={copy.illustrationAlt}
+                width="1254"
+                height="1254"
+              />
+            </picture>
+          </figure>
+        </div>
         <div class="faq-list">
           {
             copy.faqs.map((item) => (

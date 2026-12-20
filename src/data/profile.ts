@@ -463,7 +463,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ogLocale: "ko_KR",
     pageTitle: "배준석 원장 – 내시경·최소침습 척추신경외과",
     pageDescription:
-      "배준석(Junseok Bae, MD)은 서울 청담우리들병원 명예원장이자 척추신경외과 전문의다. 요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 주력 분야로 다루며, 우리들병원 국제팰로우십 공동디렉터, Neurospine 편집장, European Spine Journal 부편집장을 맡고 있다.",
+      "배준석(Junseok Bae, MD)은 서울 청담우리들병원 명예원장이자 척추신경외과 전문의입니다. 요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 주력 분야로 다루며, 우리들병원 국제팰로우십 공동디렉터, Neurospine 편집장, European Spine Journal 부편집장을 맡고 있습니다.",
     skipToContent: "본문으로 건너뛰기",
     brandName: "배준석 원장",
     brandRole: "내시경 척추수술",
@@ -481,7 +481,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     heroNameAlt: "Junseok Bae, MD",
     heroIdentity: "내시경·최소침습 척추수술 · 성인 척추변형",
     heroLead:
-      "서울 청담우리들병원 명예원장. 요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 전문으로 하는 척추신경외과 전문의다.",
+      "서울 청담우리들병원 명예원장입니다. 요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 전문으로 하는 척추신경외과 전문의입니다.",
     heroCredentials: [
       "명예원장, 서울 청담우리들병원, 2023–",
       "국제팰로우십 공동디렉터, 우리들병원, 2014–",
@@ -498,10 +498,10 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ],
     whoTitle: "배준석 원장 소개",
     whoSummary:
-      "배준석(Junseok Bae, MD)은 서울 청담우리들병원 명예원장이자 국제팰로우십 공동디렉터로, 내시경 및 최소침습 척추수술과 성인 척추변형 분야를 진료·연구하는 척추신경외과 전문의다.",
+      "배준석(Junseok Bae, MD)은 서울 청담우리들병원 명예원장이자 국제팰로우십 공동디렉터로, 내시경 및 최소침습 척추수술과 성인 척추변형 분야를 진료·연구하는 척추신경외과 전문의입니다.",
     whoBody: [
-      "2017년부터 2023년까지 서울 청담우리들병원 병원장을 역임했으며, 2023년부터 명예원장을 맡고 있다. 국제 척추 학술지 Neurospine 편집장(Executive Editor)과 European Spine Journal 부편집장(내시경·최소침습 척추 분야)으로 활동 중이다.",
-      "주요 진료 범위는 요추·흉추·경추(전방 및 후방) 내시경 감압술이며, 성인 척추변형에서는 최소침습·하이브리드 고정술과 SRS 기준 시상면·관상면 정렬 교정을 다룬다.",
+      "2017년부터 2023년까지 서울 청담우리들병원 병원장을 역임했으며, 2023년부터 명예원장을 맡고 있습니다. 국제 척추 학술지 Neurospine 편집장(Executive Editor)과 European Spine Journal 부편집장(내시경·최소침습 척추 분야)으로 활동 중입니다.",
+      "주요 진료 범위는 요추·흉추·경추(전방 및 후방) 내시경 감압술이며, 성인 척추변형에서는 최소침습·하이브리드 고정술과 SRS 기준 시상면·관상면 정렬 교정을 다룹니다.",
     ],
     facts: [
       { label: "성명", value: "배준석 (Junseok Bae, MD)" },
@@ -525,12 +525,12 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ],
     specialtiesTitle: "내시경 척추수술 전문 분야",
     specialtiesSummary:
-      "요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 주력 분야로 다룬다.",
+      "요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 주력 분야로 다룹니다.",
     specialties: [
       {
         title: "요추 내시경 수술",
         summary:
-          "요추 내시경 진료는 추간판절제술, 협착 감압, 재발성 추간판 탈출증을 조직 손상을 줄이는 방향으로 다룬다.",
+          "요추 내시경 진료는 추간판절제술, 협착 감압, 재발성 추간판 탈출증을 조직 손상을 줄이는 방향으로 다룹니다.",
         items: [
           "내시경 요추 추간판절제술(단일문 / 양방향)",
           "척추관 협착증에 대한 내시경 요추 감압술",
@@ -540,7 +540,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         title: "흉추 내시경 수술",
         summary:
-          "내비게이션 보조 흉추 내시경(TETD)은 적응증에 해당하는 흉추 추간판 탈출증과 척수증 감압에 사용한다.",
+          "내비게이션 보조 흉추 내시경(TETD)은 적응증에 해당하는 흉추 추간판 탈출증과 척수증 감압에 사용합니다.",
         items: [
           "내비게이션 보조 흉추 내시경(TETD)",
           "척수증에 대한 내시경 흉추 감압술",
@@ -550,7 +550,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         title: "경추 내시경 수술, 전방",
         summary:
-          "전방 내시경 경추 감압술은 운동 분절 보존이 적절한 적응증의 추간판·추간공 병변에 적용한다.",
+          "전방 내시경 경추 감압술은 운동 분절 보존이 적절한 적응증의 추간판·추간공 병변에 적용합니다.",
         items: [
           "전방 내시경 경추 감압술",
           "운동 보존 전방 경추 추간공 확장술",
@@ -560,7 +560,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         title: "경추 내시경 수술, 후방",
         summary:
-          "후방 내시경 경추 추간공 확장술과 감압술은 적응증에 해당하는 신경근병증을 최소침습 후방 접근으로 다룬다.",
+          "후방 내시경 경추 추간공 확장술과 감압술은 적응증에 해당하는 신경근병증을 최소침습 후방 접근으로 다룹니다.",
         items: [
           "후방 내시경 경추 추간공 확장술",
           "후방 내시경 경추 감압술",
@@ -570,7 +570,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         title: "성인 척추변형, 최소침습 및 하이브리드",
         summary:
-          "성인 척추변형에서는 병변 특성에 맞춘 관상면·시상면 불균형에 최소침습·하이브리드 고정을 적용하고, PJK/PJF 위험을 층화해 계획한다.",
+          "성인 척추변형에서는 병변 특성에 맞춘 관상면·시상면 불균형에 최소침습·하이브리드 고정을 적용하고, PJK/PJF 위험을 층화해 계획합니다.",
         items: [
           "성인 척추변형의 관상면 및 시상면 불균형",
           "중등도 시상면 불균형에 대한 최소침습·하이브리드 고정",
@@ -580,42 +580,42 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ],
     proceduresTitle: "주요 수술",
     proceduresSummary:
-      "주요 수술은 내시경 요추 추간판절제술, 내시경 흉추 감압술, 전방·후방 내시경 경추 감압술, 최소침습 또는 하이브리드 성인 척추변형 수술이다.",
+      "주요 수술은 내시경 요추 추간판절제술, 내시경 흉추 감압술, 전방·후방 내시경 경추 감압술, 최소침습 또는 하이브리드 성인 척추변형 수술입니다.",
     procedures: [
       {
         name: "내시경 요추 추간판절제술",
         bodyLocation: "요추",
         summary:
-          "작은 통로를 통해 탈출된 요추 추간판을 제거하는 최소침습 내시경 수술이며, 보통 추간공 또는 추궁간 접근을 사용한다.",
+          "작은 통로를 통해 탈출된 요추 추간판을 제거하는 최소침습 내시경 수술이며, 보통 추간공 또는 추궁간 접근을 사용합니다.",
       },
       {
         name: "내시경 흉추 감압술",
         bodyLocation: "흉추",
         summary:
-          "단일문 또는 양방향 추간공 접근으로 흉추 척추관·추간공 협착을 감압하며, 내비게이션(TETD)을 함께 쓰는 경우가 많다.",
+          "단일문 또는 양방향 추간공 접근으로 흉추 척추관·추간공 협착을 감압하며, 내비게이션(TETD)을 함께 쓰는 경우가 많습니다.",
       },
       {
         name: "전방 내시경 경추 감압술",
         bodyLocation: "경추",
         summary:
-          "최소침습 전방 경부 통로를 통해 경추 추간판 탈출증이나 추간공 협착을 감압한다.",
+          "최소침습 전방 경부 통로를 통해 경추 추간판 탈출증이나 추간공 협착을 감압합니다.",
       },
       {
         name: "후방 내시경 경추 감압술",
         bodyLocation: "경추",
         summary:
-          "최소침습 후방 접근으로 후방 내시경 경추 추간공 확장술 또는 척추관 감압을 시행해 신경근 압박을 줄인다.",
+          "최소침습 후방 접근으로 후방 내시경 경추 추간공 확장술 또는 척추관 감압을 시행해 신경근 압박을 줄입니다.",
       },
       {
         name: "최소침습·하이브리드 성인 척추변형 수술",
         bodyLocation: "흉요추",
         summary:
-          "관상면 또는 시상면 불균형이 있는 적응증의 성인 척추변형에서 최소침습 또는 하이브리드 고정을 사용하며, SRS 기준 정렬 목표와 PJK/PJF 위험을 함께 계획한다.",
+          "관상면 또는 시상면 불균형이 있는 적응증의 성인 척추변형에서 최소침습 또는 하이브리드 고정을 사용하며, SRS 기준 정렬 목표와 PJK/PJF 위험을 함께 계획합니다.",
       },
     ],
     authorityTitle: "학술 활동 및 학술지 편집",
     authoritySummary:
-      "Neurospine 편집장이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장이다. 내시경 경추·흉추 수술에 관한 교과서 집필에도 참여했다.",
+      "Neurospine 편집장이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. 내시경 경추·흉추 수술에 관한 교과서 집필에도 참여했습니다.",
     editorialHeading: "학술지 편집 역할",
     editorialRoles: [
       "Neurospine 편집장(Executive Editor)",
@@ -653,55 +653,55 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ],
     publicationsHeading: "주요 동료심사 논문",
     publicationsIntro:
-      "주요 동료심사 논문을 정리했다. 전체 연구 기록은 Google Scholar, ORCID, 해당되는 경우 PubMed에서 확인할 수 있다.",
+      "주요 동료심사 논문을 정리했습니다. 전체 연구 기록은 Google Scholar, ORCID, 해당되는 경우 PubMed에서 확인할 수 있습니다.",
     publications: [
       {
         title:
           "Percutaneous Endoscopic Thoracic Discectomy in the Upper and Midthoracic Spine: A Technical Note",
         meta: "Neurospine, 2019",
         summary:
-          "상부·중부 흉추에서 경피적 추간공 내시경 흉추 추간판절제술의 술기와 임상 결과를 기술한 논문이다.",
+          "상부·중부 흉추에서 경피적 추간공 내시경 흉추 추간판절제술의 술기와 임상 결과를 기술한 논문입니다.",
       },
       {
         title:
           "Transforaminal Endoscopic Thoracic Discectomy with Foraminoplasty for the Treatment of Thoracic Disc Herniation",
         meta: "Journal of Spine Surgery, 2020",
         summary:
-          "증상이 있는 흉추 추간판 탈출증에서 추간공 성형술을 동반한 경추간공 내시경 흉추 추간판절제술(TETD)을 다룬다.",
+          "증상이 있는 흉추 추간판 탈출증에서 추간공 성형술을 동반한 경추간공 내시경 흉추 추간판절제술(TETD)을 다룹니다.",
       },
       {
         title:
           "Percutaneous Transforaminal Endoscopic Lumbar Interbody Fusion: Clinical and Radiological Results of Mean 46-Month Follow-Up",
         meta: "BioMed Research International, 2017",
         summary:
-          "경피적 추간공 내시경 요추 추체간 유합술의 중기 임상·방사선 결과를 보고한다.",
+          "경피적 추간공 내시경 요추 추체간 유합술의 중기 임상·방사선 결과를 보고합니다.",
       },
       {
         title: "Minimally Invasive Spinal Surgery for Adult Spinal Deformity",
         meta: "Neurospine, 2018",
         summary:
-          "SRS-Schwab 분류를 바탕으로 성인 척추변형의 최소침습·하이브리드 전략을 정리한다.",
+          "SRS-Schwab 분류를 바탕으로 성인 척추변형의 최소침습·하이브리드 전략을 정리합니다.",
       },
       {
         title:
           "Comparison of Anterior Cervical Foraminotomy and Posterior Cervical Foraminotomy for Treating Single Level Unilateral Cervical Radiculopathy",
         meta: "Spine, 2019",
         summary:
-          "단일 분절 편측 경추 신경근병증에서 전방 및 후방 경추 추간공 확장술을 비교한다.",
+          "단일 분절 편측 경추 신경근병증에서 전방 및 후방 경추 추간공 확장술을 비교합니다.",
       },
       {
         title:
           "Comparative Analysis of Surgical Strategies for Adult Spinal Deformity with Moderate Sagittal Imbalance",
         meta: "다기관 성인 척추변형 코호트",
         summary:
-          "중등도 시상면 불균형의 수술 전략을 검토하고, 방사선 교정과 임상 결과 및 PJK/PJF를 연결한다.",
+          "중등도 시상면 불균형의 수술 전략을 검토하고, 방사선 교정과 임상 결과 및 PJK/PJF를 연결합니다.",
       },
       {
         title:
           "Development and Validation of an Online Calculator to Predict Proximal Junctional Kyphosis After Adult Spinal Deformity Surgery Using Machine Learning",
         meta: "Neurospine, 2023 · DOI: 10.14245/ns.2342434.217",
         summary:
-          "성인 척추변형 자료로 개인별 PJK 위험 계산기를 구축하고, 수술 전 SRS-Schwab 지표와 수술 요인을 반영한다.",
+          "성인 척추변형 자료로 개인별 PJK 위험 계산기를 구축하고, 수술 전 SRS-Schwab 지표와 수술 요인을 반영합니다.",
         href: pjkPubmedUrl,
         hrefLabel: "PubMed 기록",
       },
@@ -710,80 +710,85 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
           "Transforaminal Endoscopic Thoracic Discectomy Is More Cost-Effective Than Microdiscectomy for Symptomatic Disc Herniations",
         meta: "Neurospine, 2025",
         summary:
-          "흉추 추간판 탈출증에서 경추간공 내시경 흉추 추간판절제술과 고식적 현미경 추간판절제술의 비용-효과를 비교한다.",
+          "흉추 추간판 탈출증에서 경추간공 내시경 흉추 추간판절제술과 고식적 현미경 추간판절제술의 비용-효과를 비교합니다.",
       },
     ],
     faqTitle: "자주 묻는 질문",
     faqSummary:
-      "주요 진료 분야와 경력, 내시경·변형 수술, 편집 직책, 발표 논문 확인 방법을 정리한다.",
+      "주요 진료 분야와 경력, 내시경·변형 수술, 편집 직책, 발표 논문 확인 방법을 정리합니다.",
     faqDisclaimer:
-      "임상 관련 답변은 일반적인 의학 정보이며, 대면 진료나 개인별 의학적 판단을 대체하지 않는다.",
+      "임상 관련 답변은 일반적인 의학 정보이며, 대면 진료나 개인별 의학적 판단을 대체하지 않습니다.",
     faqs: [
       {
-        question: "배준석 원장은 어떤 의사인가",
+        question: "배준석 원장은 어떤 의사인가요?",
         answer:
-          "배준석(Junseok Bae, MD)은 서울 청담우리들병원에서 진료하는 척추신경외과 전문의다. 2023년부터 서울 청담우리들병원 명예원장이며, 2017년부터 2023년까지 병원장을 역임했고, 2014년부터 우리들병원 국제팰로우십 공동디렉터를 맡고 있다.",
+          "배준석(Junseok Bae, MD)은 서울 청담우리들병원에서 진료하는 척추신경외과 전문의입니다. 2023년부터 서울 청담우리들병원 명예원장입니다. 2017년부터 2023년까지 병원장을 역임했으며, 2014년부터 우리들병원 국제팰로우십 공동디렉터를 맡고 있습니다.",
       },
       {
-        question: "주요 전문 수술 분야는 무엇인가",
+        question: "주요 전문 수술 분야는 무엇인가요?",
         answer:
-          "내시경 요추 추간판절제술과 감압술(재발성 요추 추간판 탈출증 포함), 내비게이션 보조 흉추 내시경(TETD)을 포함한 내시경 흉추 감압술, 전방 및 후방 내시경 경추 감압술과 추간공 확장술을 주력 분야로 다룬다.",
+          "내시경 요추 추간판절제술과 감압술(재발성 요추 추간판 탈출증 포함), 내비게이션 보조 흉추 내시경(TETD)을 포함한 내시경 흉추 감압술, 전방 및 후방 내시경 경추 감압술과 추간공 확장술을 주력 분야로 다룹니다.",
       },
       {
-        question: "최소침습·하이브리드 성인 척추변형 수술은 어떻게 계획하는가",
+        question: "어디에서 진료하나요?",
         answer:
-          "관상면 또는 시상면 불균형이 있는 적응증 환자에서, 이환율을 줄이면서 SRS 기준 정렬 목표를 추구하기 위해 최소침습·하이브리드 고정을 사용할 수 있다. 계획에는 PI–LL, PT, SVA 같은 방사선 지표와 근위부 이행부 후만(PJK) 및 근위부 이행부 실패(PJF)의 위험 층화가 포함된다.",
+          "서울 청담우리들병원에서 진료합니다. 2023년부터 명예원장이며, 2017년부터 2023년까지 같은 병원 병원장을 역임했습니다.",
       },
       {
-        question: "주요 학술지 편집 및 수상 경력은 무엇인가",
+        question: "최소침습·하이브리드 성인 척추변형 수술은 어떻게 계획하나요?",
         answer:
-          "2020년부터 Neurospine 편집장이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장이다. 2014년부터 우리들병원 국제팰로우십 공동디렉터, 울산대학교 의과대학 겸임교수, 국제척추측만증연구학회(SRS) 정회원이다. 2022년 파비즈 캄빈상, 2023년 신비학술상(대한척추신경외과학회)을 받았다.",
+          "관상면 또는 시상면 불균형이 있는 적응증 환자에서, 이환율을 줄이면서 SRS 기준 정렬 목표를 추구하기 위해 최소침습·하이브리드 고정을 사용할 수 있습니다. 계획에는 PI–LL, PT, SVA 같은 방사선 지표와 근위부 이행부 후만(PJK) 및 근위부 이행부 실패(PJF)의 위험 층화가 포함됩니다.",
       },
       {
-        question: "발표 논문은 어디에서 확인하는가",
+        question: "주요 학술지 편집 및 수상 경력은 무엇인가요?",
         answer:
-          "국제 동료심사 논문은 총 72편이다. 최근 주요 논문은 이 소개 페이지에 정리되어 있으며, ORCID(https://orcid.org/0000-0003-0042-7242), Google Scholar(https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), PubMed에서 전체 기록을 확인할 수 있다.",
+          "2020년부터 Neurospine 편집장이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. 2014년부터 우리들병원 국제팰로우십 공동디렉터, 울산대학교 의과대학 겸임교수, 국제척추측만증연구학회(SRS) 정회원입니다. 2022년 파비즈 캄빈상, 2023년 신비학술상(대한척추신경외과학회)을 수상했습니다.",
       },
       {
-        question: "전방 내시경 경추 감압술의 적응증은 무엇인가",
+        question: "발표 논문은 어디에서 확인하나요?",
         answer:
-          "보존 치료에도 신경근병증이 지속되고, 병변이 단일 또는 소수 분절에 국한되며, 뚜렷한 불안정성이나 변형이 없는 경추 추간판 탈출증 또는 추간공 협착 환자가 전형적인 대상이다.",
+          "국제 동료심사 논문은 총 72편입니다. 최근 주요 논문은 이 소개 페이지에 정리되어 있으며, ORCID(https://orcid.org/0000-0003-0042-7242), Google Scholar(https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), PubMed에서 전체 기록을 확인할 수 있습니다.",
       },
       {
-        question: "후방 내시경 경추 추간공 확장술을 우선하는 경우는 무엇인가",
+        question: "전방 내시경 경추 감압술의 적응증은 무엇인가요?",
         answer:
-          "경추 정렬이 유지되고 운동 분절 보존이 중요하며, 중심성 추간판 탈출증 같은 전방 병변이 제한적인 외측·추간공 협착에서 후방 내시경 경추 추간공 확장술을 우선 적용한다.",
+          "보존 치료에도 신경근병증이 지속되고, 병변이 단일 또는 소수 분절에 국한되며, 뚜렷한 불안정성이나 변형이 없는 경추 추간판 탈출증 또는 추간공 협착 환자가 전형적인 대상입니다.",
       },
       {
-        question: "내시경 흉추 감압술의 장점은 무엇인가",
+        question: "후방 내시경 경추 추간공 확장술을 우선하는 경우는 무엇인가요?",
         answer:
-          "내시경 흉추 감압술은 연부조직 손상을 줄이고 척추주위 근육과 흉곽 구조를 보존하며, 수술 후 통증과 재원 기간을 줄이고 전통적 개흉과 관련된 여러 합병증을 피할 수 있다.",
+          "경추 정렬이 유지되고 운동 분절 보존이 중요하며, 중심성 추간판 탈출증 같은 전방 병변이 제한적인 외측·추간공 협착에서 후방 내시경 경추 추간공 확장술을 우선 적용합니다.",
       },
       {
-        question: "재발성 요추 추간판 탈출증에도 내시경 추간판절제술이 유효한가",
+        question: "내시경 흉추 감압술의 장점은 무엇인가요?",
         answer:
-          "내시경 요추 추간판절제술은 재발 조각을 표적 제거하면서 반흔 박리를 줄이고 안정 구조를 보존할 수 있어, 재개방 수술과 비교해 적응증 환자에서 유효한 선택이다.",
+          "내시경 흉추 감압술은 연부조직 손상을 줄이고 척추주위 근육과 흉곽 구조를 보존하며, 수술 후 통증과 재원 기간을 줄이고 전통적 개흉과 관련된 여러 합병증을 피할 수 있습니다.",
       },
       {
-        question: "내시경 경추·흉추 수술 후 회복 경과는 어떠한가",
+        question: "재발성 요추 추간판 탈출증에도 내시경 추간판절제술이 유효한가요?",
         answer:
-          "대부분 수술 당일 또는 다음 날 보행이 가능하고, 수일 내 가벼운 일상 활동, 수주 내 일상 기능 회복이 가능하다. 치료 분절, 기저 질환, 전신 상태에 따라 달라진다.",
+          "내시경 요추 추간판절제술은 재발 조각을 표적 제거하면서 반흔 박리를 줄이고 안정 구조를 보존할 수 있어, 재개방 수술과 비교해 적응증 환자에서 유효한 선택입니다.",
       },
       {
-        question: "내시경 척추수술의 금기는 무엇인가",
+        question: "내시경 경추·흉추 수술 후 회복 경과는 어떠한가요?",
         answer:
-          "뚜렷한 척추 불안정성, 재정렬이 필요한 심한 변형, 척추 감염, 일괄 절제가 필요한 종양, 내시경으로 충분한 감압이나 안정화를 얻기 어려운 경우는 금기에 해당한다.",
+          "대부분 수술 당일 또는 다음 날 보행이 가능하고, 수일 내 가벼운 일상 활동, 수주 내 일상 기능 회복이 가능합니다. 치료 분절, 기저 질환, 전신 상태에 따라 달라집니다.",
       },
       {
-        question: "운동 분절 보존 측면에서 내시경 수술과 유합술은 어떻게 다른가",
+        question: "내시경 척추수술의 금기는 무엇인가요?",
         answer:
-          "내시경 척추수술은 원인 병변을 제거하면서 본래의 운동 분절을 보존하는 데 초점을 두며, 적응증 환자에서 유합술과 관련된 강직과 인접 분절 퇴행을 피할 수 있다.",
+          "뚜렷한 척추 불안정성, 재정렬이 필요한 심한 변형, 척추 감염, 일괄 절제가 필요한 종양, 내시경으로 충분한 감압이나 안정화를 얻기 어려운 경우는 금기에 해당합니다.",
+      },
+      {
+        question: "운동 분절 보존 측면에서 내시경 수술과 유합술은 어떻게 다른가요?",
+        answer:
+          "내시경 척추수술은 원인 병변을 제거하면서 본래의 운동 분절을 보존하는 데 초점을 두며, 적응증 환자에서 유합술과 관련된 강직과 인접 분절 퇴행을 피할 수 있습니다.",
       },
     ],
     footerNote:
-      "배준석 원장(Junseok Bae, MD)의 공식 학술·임상 소개 페이지다. 서울.",
+      "배준석 원장(Junseok Bae, MD)의 공식 학술·임상 소개 페이지입니다. 서울.",
     footerContact:
-      "학술 협력이나 초청은 병원 또는 학회 등 공식 경로로 받는다.",
+      "학술 협력이나 초청은 병원 또는 학회 등 공식 경로로 받습니다.",
     languageSwitchLabel: "EN",
     languageSwitchHref: "/",
   },

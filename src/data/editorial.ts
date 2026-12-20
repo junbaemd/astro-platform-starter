@@ -272,7 +272,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     marqueePlayAria: "소속 목록 자동 스크롤 재생",
     explorerTitle: "내시경 척추수술 전문 분야",
     explorerSummary:
-      "요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 주력 분야로 다룬다.",
+      "요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 주력 분야로 다룹니다.",
     regions: [
       {
         id: "lumbar",
@@ -280,7 +280,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         tab: "요추",
         title: "요추 내시경",
         focus:
-          "요추 진료는 내시경 추간판절제술, 협착 감압, 재발성 추간판 탈출증을 조직 손상을 줄이는 방향으로 다룬다.",
+          "요추 진료는 내시경 추간판절제술, 협착 감압, 재발성 추간판 탈출증을 조직 손상을 줄이는 방향으로 다룹니다.",
         procedures: [
           "내시경 요추 추간판절제술(TELD 포함)",
           "척추관 협착증에 대한 내시경 요추 감압술",
@@ -288,7 +288,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
           "유합이 필요한 경우의 경추간공 내시경 요추 접근(TELF 포함)",
         ],
         philosophy:
-          "해부학적으로 가능한 범위에서 압박 병변을 표적 제거하면서 안정 구조를 보존하는 것을 목표로 한다.",
+          "해부학적으로 가능한 범위에서 압박 병변을 표적 제거하면서 안정 구조를 보존하는 것을 목표로 합니다.",
       },
       {
         id: "thoracic",
@@ -296,7 +296,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         tab: "흉추",
         title: "흉추 내시경",
         focus:
-          "내비게이션 보조 흉추 내시경(TETD)은 적응증에 해당하는 흉추 추간판 탈출증과 척수증 감압에 사용한다.",
+          "내비게이션 보조 흉추 내시경(TETD)은 적응증에 해당하는 흉추 추간판 탈출증과 척수증 감압에 사용합니다.",
         procedures: [
           "완전 내시경 흉추 추간판절제술",
           "내비게이션 보조 흉추 내시경(TETD)",
@@ -304,7 +304,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
           "적응증에 해당하는 흉추 병변의 상관절돌기 경유 접근",
         ],
         philosophy:
-          "전통적 개방 흉추 접근의 조직 손상을 줄이면서 추간판 또는 척추관에 도달하도록 계획한다.",
+          "전통적 개방 흉추 접근의 조직 손상을 줄이면서 추간판 또는 척추관에 도달하도록 계획합니다.",
       },
       {
         id: "cervical",
@@ -312,14 +312,14 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         tab: "경추",
         title: "경추 내시경",
         focus:
-          "운동 분절 보존이 적절한 적응증의 추간판·추간공 병변에 전방 및 후방 내시경 경추 감압술을 적용한다.",
+          "운동 분절 보존이 적절한 적응증의 추간판·추간공 병변에 전방 및 후방 내시경 경추 감압술을 적용합니다.",
         procedures: [
           "전방 내시경 경추 감압술",
           "후방 내시경 경추 추간공 확장술 및 감압술",
           "신경근병증에 대한 운동 보존 경추 감압",
         ],
         philosophy:
-          "압박 위치, 정렬, 적응증 환자에서의 운동 보존 목표에 따라 접근을 정한다.",
+          "압박 위치, 정렬, 적응증 환자에서의 운동 보존 목표에 따라 접근을 정합니다.",
       },
       {
         id: "deformity",
@@ -327,7 +327,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
         tab: "성인 척추변형",
         title: "성인 척추변형",
         focus:
-          "성인 척추변형에서는 병변 특성에 맞춘 관상면·시상면 불균형에 최소침습·하이브리드 고정을 적용하고, PJK/PJF 위험을 층화해 계획한다.",
+          "성인 척추변형에서는 병변 특성에 맞춘 관상면·시상면 불균형에 최소침습·하이브리드 고정을 적용하고, PJK/PJF 위험을 층화해 계획합니다.",
         procedures: [
           "최소침습 척추변형 수술",
           "중등도 시상면 불균형의 하이브리드 고정",
@@ -335,12 +335,12 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
           "병변 특성에 맞춘 척추 재건에서의 인대 재건",
         ],
         philosophy:
-          "SRS 기준 정렬 목표와 근위부 이행부 후만·실패에 대한 임상 평가를 바탕으로 계획한다.",
+          "SRS 기준 정렬 목표와 근위부 이행부 후만·실패에 대한 임상 평가를 바탕으로 계획합니다.",
       },
     ],
     careerTitle: "주요 경력 및 학술 활동",
     careerSummary:
-      "병원 보직, 팰로우십 교육, 방문 연구, 학술지 편집 이력을 시간 순으로 정리했다.",
+      "병원 보직, 팰로우십 교육, 방문 연구, 학술지 편집 이력을 시간 순으로 정리했습니다.",
     timeline: [
       { year: "2014", title: "국제팰로우십 공동디렉터, 우리들병원" },
       { year: "2015", title: "UCSF 방문학자(연구 팰로우십)" },
@@ -386,7 +386,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     ],
     papersTitle: "최근 주요 논문",
     papersIntro:
-      "2025–2026년 국제 학술지 게재 논문 중 대표 연구를 선별했다. 국제 동료심사 논문 총 72편을 발표했다.",
+      "2025–2026년 국제 학술지 게재 논문 중 대표 연구를 선별했습니다. 국제 동료심사 논문 총 72편을 발표했습니다.",
     papers: [
       {
         year: "2026",

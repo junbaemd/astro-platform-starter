@@ -63,6 +63,8 @@ export type ProfileCopy = {
   heroIdentity: string;
   heroLead: string;
   heroCredentials: string[];
+  portraitAlt: string;
+  illustrationAlt: string;
   profileLinks: LinkItem[];
   whoTitle: string;
   whoSummary: string;
@@ -140,6 +142,10 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       "Executive Editor, Neurospine",
       "Associate Editor, European Spine Journal (Endoscopy / Minimally Invasive Spine, since November 2026)",
     ],
+    portraitAlt:
+      "Studio portrait of Junseok Bae, MD, endoscopic and minimally invasive spine surgeon",
+    illustrationAlt:
+      "Illustration of Junseok Bae, MD, pointing to a lumbar disc on a spine model",
     profileLinks: [
       { href: orcidUrl, label: "ORCID" },
       { href: scholarUrl, label: "Google Scholar" },
@@ -481,6 +487,9 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       "Neurospine 편집장(Executive Editor)",
       "European Spine Journal 부편집장(내시경·최소침습 척추, 2026년 11월부터)",
     ],
+    portraitAlt: "내시경·최소침습 척추외과 배준석 원장 스튜디오 초상",
+    illustrationAlt:
+      "척추 모형의 요추 추간판을 가리키는 배준석 원장 일러스트",
     profileLinks: [
       { href: orcidUrl, label: "ORCID" },
       { href: scholarUrl, label: "Google Scholar" },

@@ -73,6 +73,7 @@ export function getJsonLd(locale: Locale) {
               "Spine Surgeon, Endoscopic & Minimally Invasive Spine Specialist",
             ],
         url: pageUrl,
+        image: `${SITE_URL}/images/profile.jpg`,
         description: isKo
           ? "배준석 원장(Junseok Bae, MD)은 서울에서 요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 하는 척추외과 의사입니다. 우리들병원 명예원장 겸 연구소장이며, 2017년부터 7년간 우리들병원 병원장을 지냈습니다. Neurospine 편집장이며 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다."
           : "Dr. Junseok Bae (배준석) is a spine surgeon based in Seoul, Republic of Korea, specializing in endoscopic lumbar, thoracic, and cervical (anterior and posterior) decompression, minimally invasive spine surgery, and adult spinal deformity surgery with SRS-based alignment goals. He is Honorary President and Director of the Research Center at Wooridul Spine Hospital, Seoul, and previously served as President of Wooridul Spine Hospital, Seoul for 7 years starting in 2017. He is Executive Editor of Neurospine and Associate Editor of European Spine Journal (Endoscopy / Minimally Invasive Spine section, since November 2026).",

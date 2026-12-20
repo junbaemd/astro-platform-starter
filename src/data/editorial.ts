@@ -347,14 +347,14 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
       { year: "2015–", title: "울산대학교 의과대학 겸임교수" },
       { year: "2016", title: "SMISS 최우수 논문상, 라스베이거스" },
       { year: "2017–2023", title: "전 병원장, 서울 청담우리들병원" },
-      { year: "2020–", title: "Neurospine 편집장" },
+      { year: "2020–", title: "Neurospine 편집위원" },
       { year: "2022", title: "AO Spine Davos Course 좌장 · 파비즈 캄빈상" },
       {
         year: "2023–",
         title:
           "명예원장, 서울 청담우리들병원 · 신비학술상 (대한척추신경외과학회)",
       },
-      { year: "2026–", title: "European Spine Journal 부편집장" },
+      { year: "2026–", title: "European Spine Journal 부편집위원" },
     ],
     badges: [
       "국제척추측만증연구학회(SRS) 정회원",

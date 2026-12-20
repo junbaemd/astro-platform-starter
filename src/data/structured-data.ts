@@ -75,7 +75,7 @@ export function getJsonLd(locale: Locale) {
         url: pageUrl,
         image: `${SITE_URL}/images/profile.jpg`,
         description: isKo
-          ? "배준석(Junseok Bae, MD)은 서울에서 요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 주력 분야로 다루는 척추신경외과 전문의입니다. 2023년부터 서울 청담우리들병원 명예원장이며, 2017년부터 2023년까지 병원장을 역임했습니다. 2014년부터 우리들병원 국제팰로우십 공동디렉터이며, 2020년부터 Neurospine 편집장이고 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. ORCID 0000-0003-0042-7242."
+          ? "배준석(Junseok Bae, MD)은 서울에서 요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 주력 분야로 다루는 척추신경외과 전문의입니다. 2023년부터 서울 청담우리들병원 명예원장이며, 2017년부터 2023년까지 병원장을 역임했습니다. 2014년부터 우리들병원 국제팰로우십 공동디렉터이며, 2020년부터 Neurospine 편집위원이고 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집위원입니다. ORCID 0000-0003-0042-7242."
           : "Dr. Junseok Bae (배준석) is a spine surgeon based in Seoul, Republic of Korea, specializing in endoscopic lumbar, thoracic, and cervical (anterior and posterior) decompression, minimally invasive spine surgery, and adult spinal deformity surgery with SRS-based alignment goals. He is Honorary President of Wooridul Spine Hospital (Cheongdam, Seoul) since 2023 and served as President from 2017 to 2023. He is Co-Director of the Wooridul MISS Fellowship Program, Executive Editor of Neurospine, and Associate Editor of European Spine Journal (Endoscopy / Minimally Invasive Spine section, since November 2026). ORCID 0000-0003-0042-7242.",
         nationality: "Republic of Korea",
         knowsLanguage: ["ko", "en"],
@@ -143,7 +143,7 @@ export function getJsonLd(locale: Locale) {
           },
           {
             "@type": "OrganizationRole",
-            roleName: isKo ? "편집장" : "Executive Editor",
+            roleName: isKo ? "편집위원" : "Executive Editor",
             memberOf: {
               "@type": "Periodical",
               name: "Neurospine",
@@ -152,7 +152,7 @@ export function getJsonLd(locale: Locale) {
           {
             "@type": "OrganizationRole",
             roleName: isKo
-              ? "부편집장, 내시경·최소침습 척추"
+              ? "부편집위원, 내시경·최소침습 척추"
               : "Associate Editor, Endoscopy / Minimally Invasive Spine section",
             startDate: "2026-11",
             memberOf: {

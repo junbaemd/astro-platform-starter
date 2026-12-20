@@ -180,7 +180,11 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
         value:
           "Executive Editor, Neurospine; Associate Editor, European Spine Journal",
       },
-      { label: "Award", value: "Parviz Kambin Award (2022)" },
+      {
+        label: "Awards",
+        value:
+          "Parviz Kambin Award (2022); WSC Best Paper Award (2026); 5,000+ full endoscopic spine surgeries (joimax)",
+      },
     ],
     specialtiesTitle: "Endoscopic spine surgery specialties",
     specialtiesSummary:
@@ -295,9 +299,11 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       "Lectures on thoracic endoscopy with navigation, MIS deformity strategies, and endoscopic economics.",
       "Engagement in discussions on standards for adult spinal deformity correction and alignment targets.",
     ],
-    awardsHeading: "Award",
+    awardsHeading: "Awards",
     awards: [
       "Parviz Kambin Award (2022) for contributions to endoscopic spine surgery.",
+      "WSC Best Paper Award (2026), 1st World Spinoscopy Congress and 25th KOMISS Symposium.",
+      "5,000+ Full Endoscopic Spine Surgeries Milestone Recognition (joimax).",
     ],
     textbooksHeading: "Textbook contributions",
     textbooks: [
@@ -401,7 +407,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
         question:
           "What academic and journal editorial roles does Dr. Junseok Bae hold?",
         answer:
-          "He is Executive Editor of Neurospine since 2020 and Associate Editor of European Spine Journal for the Endoscopy / Minimally Invasive Spine section since November 2026. He is also Co-Director of the Wooridul MISS Fellowship Program, Adjunct Professor at the University of Ulsan College of Medicine, and an Active Fellow of the Scoliosis Research Society.",
+          "He is Executive Editor of Neurospine since 2020 and Associate Editor of European Spine Journal for the Endoscopy / Minimally Invasive Spine section since November 2026. He is also Co-Director of the Wooridul MISS Fellowship Program, Adjunct Professor at the University of Ulsan College of Medicine, and an Active Fellow of the Scoliosis Research Society. Awards include the Parviz Kambin Award (2022), the Shinbi Academic Award (KSNS, 2023), the WSC Best Paper Award (2026) at the 1st World Spinoscopy Congress and 25th KOMISS Symposium, and joimax recognition for 5,000+ full endoscopic spine surgeries.",
       },
       {
         question: "Where can Dr. Junseok Bae’s published research be verified?",
@@ -521,7 +527,11 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
         label: "학술지 편집",
         value: "Neurospine 편집위원, European Spine Journal 부편집위원",
       },
-      { label: "수상", value: "파비즈 캄빈상 (2022)" },
+      {
+        label: "수상",
+        value:
+          "파비즈 캄빈상 (2022); WSC 최우수 논문상 (2026); 전내시경 척추수술 5,000례 이상 (joimax)",
+      },
     ],
     specialtiesTitle: "내시경 척추수술 전문 분야",
     specialtiesSummary:
@@ -637,7 +647,11 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       "성인 척추변형 교정과 정렬 목표의 기준에 관한 논의 참여.",
     ],
     awardsHeading: "수상",
-    awards: ["내시경 척추수술 기여로 Parviz Kambin Award (2022) 수상."],
+    awards: [
+      "내시경 척추수술 기여로 파비즈 캄빈상(2022)을 수상했습니다.",
+      "2026년 제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄에서 WSC 최우수 논문상을 수상했습니다.",
+      "전내시경 척추수술 5,000례 이상 달성으로 joimax 기념 트로피를 받았습니다.",
+    ],
     textbooksHeading: "교과서 집필",
     textbooks: [
       {
@@ -742,7 +756,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         question: "주요 학술지 편집 및 수상 경력은 무엇인가요?",
         answer:
-          "2020년부터 Neurospine 편집위원이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집위원입니다. 2014년부터 우리들병원 국제팰로우십 공동디렉터, 울산대학교 의과대학 겸임교수, 국제척추측만증연구학회(SRS) 정회원입니다. 2022년 파비즈 캄빈상, 2023년 신비학술상(대한척추신경외과학회)을 수상했습니다.",
+          "2020년부터 Neurospine 편집위원이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집위원입니다. 2014년부터 우리들병원 국제팰로우십 공동디렉터, 울산대학교 의과대학 겸임교수, 국제척추측만증연구학회(SRS) 정회원입니다. 2022년 파비즈 캄빈상, 2023년 신비학술상(대한척추신경외과학회), 2026년 WSC 최우수 논문상(제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄)을 수상했습니다. 전내시경 척추수술 5,000례 이상 달성으로 joimax 기념 트로피를 받았습니다.",
       },
       {
         question: "발표 논문은 어디에서 확인하나요?",

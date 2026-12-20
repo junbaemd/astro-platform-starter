@@ -29,6 +29,15 @@ export type ShelfItem = {
   meta: string;
 };
 
+export type HonorVisual = {
+  src: string;
+  width: number;
+  height: number;
+  title: string;
+  caption: string;
+  alt: string;
+};
+
 export type EditorialCopy = {
   impact: ImpactMetric[];
   marquee: string[];
@@ -51,6 +60,7 @@ export type EditorialCopy = {
   fullRecordLabel: string;
   honorsTitle: string;
   honors: string[];
+  honorVisuals: HonorVisual[];
 };
 
 const pubmedUrl = "https://pubmed.ncbi.nlm.nih.gov/?term=Junseok+Bae&sort=date";
@@ -178,6 +188,11 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
           "Honorary President, Wooridul Spine Hospital · Shinbi Academic Award (KSNS)",
       },
       { year: "2026–", title: "Associate Editor, European Spine Journal" },
+      {
+        year: "2026",
+        title:
+          "WSC Best Paper Award · 1st World Spinoscopy Congress & 25th KOMISS Symposium",
+      },
     ],
     badges: [
       "Active Fellow, Scoliosis Research Society (SRS)",
@@ -252,9 +267,40 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     honorsTitle: "Selected honors",
     honors: [
       "The Parviz Kambin Award (PASMISS, 2022)",
+      "WSC Best Paper Award (1st World Spinoscopy Congress & 25th KOMISS Symposium, 2026)",
+      "5,000+ Full Endoscopic Spine Surgeries Milestone Recognition (joimax)",
       "Shinbi Academic Award (KSNS, 2023)",
       "SMISS Best Paper Award (2016)",
       "Doctor of the Year, Wooridul Spine Hospital (2018, 2019, 2020, 2022)",
+    ],
+    honorVisuals: [
+      {
+        src: "/images/parviz-kambin-award-2022.webp",
+        width: 1152,
+        height: 864,
+        title: "Parviz Kambin Award (2022)",
+        caption:
+          "Trophy and certificate from PASMISS 2022 / ESPINEA (Singapore), inaugurated and sponsored by joimax® in recognition of scientific and educational dedication to endoscopic spinal surgery.",
+        alt: "Parviz Kambin Award 2022 trophy and certificate awarded to Junseok Bae, MD at PASMISS 2022 in Singapore",
+      },
+      {
+        src: "/images/endoscopic-5000-cases-trophy.webp",
+        width: 1152,
+        height: 864,
+        title: "5,000+ Full Endoscopic Spine Surgeries",
+        caption:
+          "Golden endoscope milestone trophy and congratulatory card from joimax® recognizing over 5,000 full-endoscopic spine procedures (following the 1,000-case milestone).",
+        alt: "joimax golden endoscope milestone trophy recognizing 5,000+ full endoscopic spine surgeries",
+      },
+      {
+        src: "/images/wsc-best-paper-award-2026.webp",
+        width: 1152,
+        height: 864,
+        title: "WSC Best Paper Award (2026)",
+        caption:
+          "Certificate presented at the 1st World Spinoscopy Congress & 25th KOMISS Symposium (November 27–28, 2026, Songdo ConvensiA, Incheon, Korea).",
+        alt: "WSC Best Paper Award 2026 certificate presented to Junseok Bae at the 1st World Spinoscopy Congress and 25th KOMISS Symposium",
+      },
     ],
   },
   ko: {
@@ -373,6 +419,11 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
           "명예원장, 서울 청담우리들병원 · 신비학술상 (대한척추신경외과학회)",
       },
       { year: "2026–", title: "European Spine Journal 부편집위원" },
+      {
+        year: "2026",
+        title:
+          "WSC 최우수 논문상 · 제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄",
+      },
     ],
     badges: [
       "국제척추측만증연구학회(SRS) 정회원",
@@ -447,9 +498,40 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     honorsTitle: "주요 수상",
     honors: [
       "파비즈 캄빈상(PASMISS, 2022)",
+      "WSC 최우수 논문상 (제1회 World Spinoscopy Congress · 제25회 KOMISS 심포지엄, 2026)",
+      "전내시경 척추수술 5,000례 이상 달성 기념 트로피 (joimax)",
       "신비학술상 (대한척추신경외과학회, 2023)",
       "SMISS 최우수 논문상(2016)",
       "우리들병원 올해의 의사상(2018, 2019, 2020, 2022)",
+    ],
+    honorVisuals: [
+      {
+        src: "/images/parviz-kambin-award-2022.webp",
+        width: 1152,
+        height: 864,
+        title: "파비즈 캄빈상 (2022)",
+        caption:
+          "내시경 척추수술 분야의 학술·교육적 공로를 인정받아 싱가포르 PASMISS 2022(ESPINEA·joimax®)에서 수상한 트로피와 상장입니다.",
+        alt: "2022년 싱가포르 PASMISS에서 배준석 원장이 수상한 파비즈 캄빈상 트로피와 상장",
+      },
+      {
+        src: "/images/endoscopic-5000-cases-trophy.webp",
+        width: 1152,
+        height: 864,
+        title: "내시경 척추수술 5,000례 이상 달성",
+        caption:
+          "1,000례에 이어 5,000례 이상의 전내시경 척추수술 임상 성과를 기념해 joimax®에서 수여한 황금 내시경 트로피와 축하카드입니다.",
+        alt: "전내시경 척추수술 5,000례 이상 달성 기념 joimax 황금 내시경 트로피와 축하카드",
+      },
+      {
+        src: "/images/wsc-best-paper-award-2026.webp",
+        width: 1152,
+        height: 864,
+        title: "WSC 최우수 논문상 (2026)",
+        caption:
+          "2026년 11월 27–28일 인천 송도컨벤시아에서 열린 제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄에서 수상한 Best Paper Award 상장입니다.",
+        alt: "제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄에서 배준석 원장이 수상한 WSC Best Paper Award 2026 상장",
+      },
     ],
   },
 };

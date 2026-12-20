@@ -224,6 +224,28 @@ const eyebrow =
           }
         </ol>
       </div>
+      <div class="page-inner honors-visuals">
+        <div class="honors-gallery">
+          {
+            editorial.honorVisuals.map((item) => (
+              <figure class="honor-figure reveal">
+                <img
+                  src={item.src}
+                  alt={item.alt}
+                  width={item.width}
+                  height={item.height}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>
+                  <strong>{item.title}</strong>
+                  <span>{item.caption}</span>
+                </figcaption>
+              </figure>
+            ))
+          }
+        </div>
+      </div>
     </section>
 
     <section class="section section-ink" id="publications">

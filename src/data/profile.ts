@@ -151,11 +151,11 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       { href: scholarUrl, label: "Google Scholar" },
       { href: linkedinUrl, label: "LinkedIn" },
     ],
-    whoTitle: "Who is Dr. Junseok Bae?",
+    whoTitle: "About Dr. Junseok Bae",
     whoSummary:
       "Dr. Junseok Bae (배준석) is a Seoul-based endoscopic and minimally invasive spine surgeon, Honorary President and Director of the Research Center at Wooridul Spine Hospital, and a journal editor for Neurospine and European Spine Journal.",
     whoBody: [
-      "His clinical affiliation listed on this site is Cheongdam Wooridul Spine Hospital, Seoul. He served as President (병원장) of Wooridul Spine Hospital, Seoul for 7 years starting in 2017.",
+      "He practices at Cheongdam Wooridul Spine Hospital in Seoul and served as President (병원장) of Wooridul Spine Hospital for seven years starting in 2017.",
       "His practice covers endoscopic lumbar, thoracic, and cervical (anterior and posterior) decompression, with additional work in adult spinal deformity surgery using minimally invasive and hybrid constructs and SRS-based alignment goals.",
     ],
     facts: [
@@ -313,7 +313,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ],
     publicationsHeading: "Selected peer-reviewed publications",
     publicationsIntro:
-      "Selected papers below are the publications already documented on this site. Verify the full record on Google Scholar, ORCID, and, where listed, PubMed.",
+      "Selected peer-reviewed papers are listed below. The full record can be verified on Google Scholar, ORCID, and, where available, PubMed.",
     publications: [
       {
         title:
@@ -377,7 +377,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     faqSummary:
       "These answers state who Dr. Junseok Bae is, which endoscopic and deformity procedures he specializes in, which editorial roles he holds, and where his published research can be verified.",
     faqDisclaimer:
-      "Clinical answers are general information drawn from this site and do not replace an in-person consultation or individualized medical advice.",
+      "Clinical answers are general information and do not replace an in-person consultation or individualized medical advice.",
     faqs: [
       {
         question: "Who is Dr. Junseok Bae?",
@@ -405,7 +405,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         question: "Where can Dr. Junseok Bae’s published research be verified?",
         answer:
-          "Selected papers are listed on this page. Independent verification is available through Google Scholar (https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), ORCID (https://orcid.org/0000-0003-0042-7242), and, for the 2023 Neurospine PJK calculator paper, PubMed (https://pubmed.ncbi.nlm.nih.gov/38171294/) and DOI 10.14245/ns.2342434.217.",
+          "Selected papers are listed below. Independent verification is available through Google Scholar (https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), ORCID (https://orcid.org/0000-0003-0042-7242), and, for the 2023 Neurospine PJK calculator paper, PubMed (https://pubmed.ncbi.nlm.nih.gov/38171294/) and DOI 10.14245/ns.2342434.217.",
       },
       {
         question:
@@ -495,11 +495,11 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       { href: scholarUrl, label: "Google Scholar" },
       { href: linkedinUrl, label: "LinkedIn" },
     ],
-    whoTitle: "배준석 원장은 누구인가",
+    whoTitle: "배준석 원장 소개",
     whoSummary:
       "배준석 원장(Junseok Bae, MD)은 서울에서 내시경·최소침습 척추수술을 하는 척추외과 의사이며, 우리들병원 명예원장 겸 연구소장이고 Neurospine과 European Spine Journal의 편집 업무를 맡고 있습니다.",
     whoBody: [
-      "이 사이트에 기재된 임상 소속은 서울 청담우리들병원입니다. 2017년부터 7년간 우리들병원 병원장을 지냈습니다.",
+      "서울 청담우리들병원에서 진료하며, 2017년부터 7년간 우리들병원 병원장을 역임했습니다.",
       "진료 범위는 요추·흉추·경추(전방 및 후방) 내시경 감압술이며, 성인 척추변형에서는 최소침습·하이브리드 고정과 SRS 기준의 정렬 목표를 다룹니다.",
     ],
     facts: [
@@ -652,7 +652,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ],
     publicationsHeading: "주요 동료심사 논문",
     publicationsIntro:
-      "아래 논문은 이 사이트에 이미 정리된 선택 문헌입니다. 전체 연구 기록은 Google Scholar, ORCID, 해당되는 경우 PubMed에서 확인할 수 있습니다.",
+      "아래는 주요 동료심사 논문입니다. 전체 연구 기록은 Google Scholar, ORCID, 해당되는 경우 PubMed에서 확인할 수 있습니다.",
     publications: [
       {
         title:
@@ -714,23 +714,23 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ],
     faqTitle: "자주 묻는 질문",
     faqSummary:
-      "아래 답변은 배준석 원장이 누구인지, 어떤 내시경·변형 수술을 전문으로 하는지, 어떤 편집 직책을 맡고 있는지, 발표 논문을 어디에서 확인할 수 있는지를 정리합니다.",
+      "아래 답변은 배준석 원장의 주요 진료 분야와 경력, 내시경·변형 수술, 편집 직책, 발표 논문 확인 방법을 정리합니다.",
     faqDisclaimer:
-      "임상 관련 답변은 이 사이트에 정리된 일반 정보이며, 대면 진료나 개인별 의학적 판단을 대체하지 않습니다.",
+      "임상 관련 답변은 일반적인 의학 정보이며, 대면 진료나 개인별 의학적 판단을 대체하지 않습니다.",
     faqs: [
       {
-        question: "배준석 원장은 누구입니까?",
+        question: "배준석 원장님은 어떤 분인가요?",
         answer:
-          "배준석 원장(Junseok Bae, MD)은 서울에서 내시경 및 최소침습 척추수술을 하는 척추외과 의사입니다. 우리들병원 명예원장 겸 연구소장이며, 2017년부터 7년간 우리들병원 병원장을 지냈고, 임상 소속은 서울 청담우리들병원입니다.",
+          "배준석 원장(Junseok Bae, MD)은 서울에서 내시경 및 최소침습 척추수술을 하는 척추외과 의사입니다. 우리들병원 명예원장 겸 연구소장이며, 2017년부터 7년간 우리들병원 병원장을 역임했고, 서울 청담우리들병원에서 진료합니다.",
       },
       {
-        question: "배준석 원장은 어떤 내시경 척추수술을 전문으로 합니까?",
+        question: "배준석 원장은 어떤 내시경 척추수술을 전문으로 하나요?",
         answer:
           "내시경 요추 추간판절제술과 감압술(재발성 요추 추간판 탈출 포함), 항법 보조 흉추 내시경(TETD)을 포함한 내시경 흉추 감압술, 전방 및 후방 내시경 경추 감압술과 추간공 확장술을 전문으로 합니다.",
       },
       {
         question:
-          "이 진료에서 최소침습 또는 하이브리드 성인 척추변형 수술은 무엇을 의미합니까?",
+          "최소침습 또는 하이브리드 성인 척추변형 수술은 어떻게 시행됩니까?",
         answer:
           "관상면 또는 시상면 불균형이 있는 선택된 성인 환자에서, 이환율을 줄이면서 SRS 기준 정렬 목표를 추구하기 위해 최소침습·하이브리드 고정을 사용할 수 있습니다. 계획에는 PI–LL, PT, SVA 같은 방사선 지표와 근위부 이행부 후만(PJK) 및 근위부 이행부 실패(PJF)의 위험 층화가 포함됩니다.",
       },
@@ -742,7 +742,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         question: "배준석 원장의 발표 논문은 어디에서 확인할 수 있습니까?",
         answer:
-          "선택 논문은 이 페이지에 정리되어 있습니다. 독립적인 확인은 Google Scholar(https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), ORCID(https://orcid.org/0000-0003-0042-7242), 2023년 Neurospine PJK 계산기 논문의 경우 PubMed(https://pubmed.ncbi.nlm.nih.gov/38171294/)와 DOI 10.14245/ns.2342434.217에서 할 수 있습니다.",
+          "주요 논문은 아래 목록에서 확인할 수 있습니다. Google Scholar(https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), ORCID(https://orcid.org/0000-0003-0042-7242), 2023년 Neurospine PJK 계산기 논문의 경우 PubMed(https://pubmed.ncbi.nlm.nih.gov/38171294/)와 DOI 10.14245/ns.2342434.217에서도 확인할 수 있습니다.",
       },
       {
         question: "전방 내시경 경추 감압술의 대상은 어떤 환자입니까?",

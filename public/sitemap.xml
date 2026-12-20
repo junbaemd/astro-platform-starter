@@ -19,4 +19,68 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/" />
   </url>
+  <url>
+    <loc>https://junspine.com/endoscopic-cervical-spine-surgery/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://junspine.com/endoscopic-cervical-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/endoscopic-cervical-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/endoscopic-cervical-spine-surgery/" />
+  </url>
+  <url>
+    <loc>https://junspine.com/ko/endoscopic-cervical-spine-surgery/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://junspine.com/endoscopic-cervical-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/endoscopic-cervical-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/endoscopic-cervical-spine-surgery/" />
+  </url>
+  <url>
+    <loc>https://junspine.com/endoscopic-thoracic-spine-surgery/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://junspine.com/endoscopic-thoracic-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/endoscopic-thoracic-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/endoscopic-thoracic-spine-surgery/" />
+  </url>
+  <url>
+    <loc>https://junspine.com/ko/endoscopic-thoracic-spine-surgery/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://junspine.com/endoscopic-thoracic-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/endoscopic-thoracic-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/endoscopic-thoracic-spine-surgery/" />
+  </url>
+  <url>
+    <loc>https://junspine.com/endoscopic-lumbar-spine-surgery/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://junspine.com/endoscopic-lumbar-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/endoscopic-lumbar-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/endoscopic-lumbar-spine-surgery/" />
+  </url>
+  <url>
+    <loc>https://junspine.com/ko/endoscopic-lumbar-spine-surgery/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://junspine.com/endoscopic-lumbar-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/endoscopic-lumbar-spine-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/endoscopic-lumbar-spine-surgery/" />
+  </url>
+  <url>
+    <loc>https://junspine.com/adult-spinal-deformity-surgery/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://junspine.com/adult-spinal-deformity-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/adult-spinal-deformity-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/adult-spinal-deformity-surgery/" />
+  </url>
+  <url>
+    <loc>https://junspine.com/ko/adult-spinal-deformity-surgery/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://junspine.com/adult-spinal-deformity-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://junspine.com/ko/adult-spinal-deformity-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://junspine.com/adult-spinal-deformity-surgery/" />
+  </url>
 </urlset>

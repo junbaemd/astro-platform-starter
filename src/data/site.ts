@@ -12,3 +12,11 @@ export const localePath: Record<Locale, string> = {
 export function canonicalUrl(locale: Locale): string {
   return `${SITE_URL}${localePath[locale]}`;
 }
+
+export function topicPath(locale: Locale, slug: string): string {
+  return locale === "ko" ? `/ko/${slug}/` : `/${slug}/`;
+}
+
+export function topicCanonicalUrl(locale: Locale, slug: string): string {
+  return `${SITE_URL}${topicPath(locale, slug)}`;
+}

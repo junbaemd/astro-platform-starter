@@ -1,0 +1,67 @@
+---
+import { serializeJsonLd } from "../data/structured-data";
+import { getTopicJsonLd, topicLocaleUrls } from "../data/topic-structured-data";
+import { OG_IMAGE_URL } from "../data/site";
+import type { TopicCopy } from "../data/topics";
+import "../styles/profile.css";
+
+interface Props {
+  copy: TopicCopy;
+}
+
+const { copy } = Astro.props;
+const { canonical, enUrl, koUrl } = topicLocaleUrls(copy.slug, copy.locale);
+const jsonLd = getTopicJsonLd(copy);
+---
+
+<!doctype html>
+<html lang={copy.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <title>{copy.pageTitle}</title>
+    <meta name="description" content={copy.pageDescription} />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Junseok Bae, MD" />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="ko" href={koUrl} />
+    <link rel="alternate" hreflang="x-default" href={enUrl} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={copy.pageTitle} />
+    <meta property="og:description" content={copy.pageDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="Junseok Bae, MD" />
+    <meta property="og:locale" content={copy.ogLocale} />
+    <meta
+      property="og:locale:alternate"
+      content={copy.locale === "en" ? "ko_KR" : "en_US"}
+    />
+    <meta property="og:image" content={OG_IMAGE_URL} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Junseok Bae, MD — endoscopic and minimally invasive spine surgeon"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={copy.pageTitle} />
+    <meta name="twitter:description" content={copy.pageDescription} />
+    <meta name="twitter:image" content={OG_IMAGE_URL} />
+
+    <script type="application/ld+json" set:html={serializeJsonLd(jsonLd)} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{copy.skipToContent}</a>
+    <slot />
+  </body>
+</html>

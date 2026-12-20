@@ -1,9 +1,46 @@
 import { profileCopy } from "./profile";
 import { SITE_URL, canonicalUrl, type Locale } from "./site";
 
-const PERSON_ID = `${SITE_URL}/#junseok-bae`;
+export const PERSON_ID = `${SITE_URL}/#person`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 const HOSPITAL_ID = `${SITE_URL}/#wooridul-spine-hospital`;
+
+export const SAME_AS = [
+  "https://orcid.org/0000-0003-0042-7242",
+  "https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko",
+  "https://www.linkedin.com/in/junseok-bae-23aa7331/",
+  "https://cheongdam.wooridul.co.kr/about/doctors?id=2",
+  "https://www.youtube.com/@JunSpine",
+  "https://blog.naver.com/junspine365",
+] as const;
+
+const SPRINGER_BOOKS = [
+  {
+    id: "book-ligament-reconstruction-for-spine",
+    name: "Ligament Reconstruction for Spine",
+    datePublished: "2026",
+  },
+  {
+    id: "book-transforaminal-endoscopy-for-lumbar-spine",
+    name: "Transforaminal Endoscopy for Lumbar Spine",
+    datePublished: "2023",
+  },
+  {
+    id: "book-endoscopic-procedures-on-the-spine-2e",
+    name: "Endoscopic Procedures on the Spine, 2nd ed.",
+    datePublished: "2023",
+  },
+  {
+    id: "book-laser-spine-surgery",
+    name: "Laser Spine Surgery",
+    datePublished: "2021",
+  },
+  {
+    id: "book-minimally-invasive-thoracic-spine-surgery",
+    name: "Minimally Invasive Thoracic Spine Surgery",
+    datePublished: "2020",
+  },
+] as const;
 
 const personRef = {
   "@id": PERSON_ID,
@@ -224,11 +261,7 @@ export function getJsonLd(locale: Locale) {
               "Machine learning risk prediction in spine surgery",
               "Economics of endoscopic spine surgery",
             ],
-        sameAs: [
-          "https://orcid.org/0000-0003-0042-7242",
-          "https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko",
-          "https://www.linkedin.com/in/junseok-bae-23aa7331/",
-        ],
+        sameAs: [...SAME_AS],
         mainEntityOfPage: { "@id": profileId },
       },
       {
@@ -308,6 +341,15 @@ export function getJsonLd(locale: Locale) {
           ? "최소침습 척추수술"
           : "Minimally invasive spine surgery",
       },
+      ...SPRINGER_BOOKS.map((book) => ({
+        "@type": "Book",
+        "@id": `${SITE_URL}/#${book.id}`,
+        name: book.name,
+        datePublished: book.datePublished,
+        inLanguage: "en",
+        publisher: { "@type": "Organization", name: "Springer" },
+        editor: { "@id": PERSON_ID },
+      })),
       scholarlyArticle({
         id: "article-fetd-thoracotomy-2026",
         name: "Comparable outcomes for full-endoscopic thoracic discectomy and open thoracotomy for myelopathic thoracic disc herniations regardless of radiological severity",

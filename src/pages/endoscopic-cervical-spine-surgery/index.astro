@@ -1,0 +1,11 @@
+---
+import TopicLayout from "../../layouts/TopicLayout.astro";
+import TopicPage from "../../components/profile/TopicPage.astro";
+import { getTopicCopy } from "../../data/topics";
+
+const copy = getTopicCopy("en", "endoscopic-cervical-spine-surgery");
+---
+
+<TopicLayout copy={copy}>
+  <TopicPage copy={copy} />
+</TopicLayout>

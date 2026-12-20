@@ -1,0 +1,235 @@
+---
+import { pjkCalculator, profileCopy } from "../../data/profile";
+import type { Locale } from "../../data/site";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = profileCopy[locale];
+const calculatorLabel =
+  locale === "ko" ? pjkCalculator.labelKo : pjkCalculator.labelEn;
+---
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href={locale === "ko" ? "/ko/" : "/"}>
+      <span class="brand-name">{copy.brandName}</span>
+      <span class="brand-role">{copy.brandRole}</span>
+    </a>
+    <div class="nav-cluster">
+      <nav class="site-nav" aria-label={copy.navAria}>
+        <ul>
+          {
+            copy.nav.map((item) => (
+              <li>
+                <a href={item.href}>{item.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+      <div class="lang-switch" aria-label={copy.languageAria}>
+        <a href="/" aria-current={locale === "en" ? "true" : undefined}>EN</a>
+        <a href="/ko/" aria-current={locale === "ko" ? "true" : undefined}
+          >한국어</a
+        >
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <section class="hero">
+      <div class="page-inner">
+        <p class="kicker">{copy.heroKicker}</p>
+        <h1>{copy.heroName}</h1>
+        <p class="hero-alt">{copy.heroNameAlt}</p>
+        <p class="hero-identity">{copy.heroIdentity}</p>
+        <p class="hero-lead">{copy.heroLead}</p>
+        <ul class="credential-list">
+          {copy.heroCredentials.map((item) => <li>{item}</li>)}
+        </ul>
+        <ul class="profile-links">
+          {
+            copy.profileLinks.map((item) => (
+              <li>
+                <a href={item.href} rel="noopener noreferrer" target="_blank">
+                  {item.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="who">
+      <div class="page-inner">
+        <h2>{copy.whoTitle}</h2>
+        <p class="section-summary">{copy.whoSummary}</p>
+        <div class="prose">
+          {copy.whoBody.map((paragraph) => <p>{paragraph}</p>)}
+        </div>
+        <div class="fact-grid">
+          {
+            copy.facts.map((fact) => (
+              <div class="fact-row">
+                <div class="fact-label">{fact.label}</div>
+                <div>{fact.value}</div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="specialties">
+      <div class="page-inner">
+        <h2>{copy.specialtiesTitle}</h2>
+        <p class="section-summary">{copy.specialtiesSummary}</p>
+        <div class="specialty-grid">
+          {
+            copy.specialties.map((item) => (
+              <section class="specialty-card">
+                <h3>{item.title}</h3>
+                <p>{item.summary}</p>
+                <ul class="item-list">
+                  {item.items.map((entry) => (
+                    <li>{entry}</li>
+                  ))}
+                </ul>
+              </section>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="procedures">
+      <div class="page-inner">
+        <h2>{copy.proceduresTitle}</h2>
+        <p class="section-summary">{copy.proceduresSummary}</p>
+        <div class="procedure-grid">
+          {
+            copy.procedures.map((item) => (
+              <section class="procedure-card">
+                <p class="meta">{item.bodyLocation}</p>
+                <h3>{item.name}</h3>
+                <p>{item.summary}</p>
+              </section>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="authority">
+      <div class="page-inner">
+        <h2>{copy.authorityTitle}</h2>
+        <p class="section-summary">{copy.authoritySummary}</p>
+        <div class="authority-grid">
+          <section class="authority-block">
+            <h3>{copy.editorialHeading}</h3>
+            <ul class="item-list">
+              {copy.editorialRoles.map((item) => <li>{item}</li>)}
+            </ul>
+          </section>
+          <section class="authority-block">
+            <h3>{copy.societiesHeading}</h3>
+            <ul class="item-list">
+              {copy.societies.map((item) => <li>{item}</li>)}
+            </ul>
+          </section>
+          <section class="authority-block">
+            <h3>{copy.teachingHeading}</h3>
+            <ul class="item-list">
+              {copy.teaching.map((item) => <li>{item}</li>)}
+            </ul>
+          </section>
+          <section class="authority-block">
+            <h3>{copy.awardsHeading}</h3>
+            <ul class="item-list">
+              {copy.awards.map((item) => <li>{item}</li>)}
+            </ul>
+          </section>
+        </div>
+
+        <section class="authority-block">
+          <h3>{copy.textbooksHeading}</h3>
+          <ul class="plain-list">
+            {
+              copy.textbooks.map((item) => (
+                <li>
+                  <strong>{item.title}.</strong> {item.detail}
+                </li>
+              ))
+            }
+          </ul>
+        </section>
+
+        <section>
+          <h3>{copy.publicationsHeading}</h3>
+          <p class="section-summary">{copy.publicationsIntro}</p>
+          <ol class="pub-list">
+            {
+              copy.publications.map((item) => (
+                <li class="pub-item">
+                  <p class="meta">{item.meta}</p>
+                  <h3>{item.title}</h3>
+                  <p>{item.summary}</p>
+                  {item.href && item.hrefLabel ? (
+                    <p>
+                      <a href={item.href} rel="noopener noreferrer" target="_blank">
+                        {item.hrefLabel}
+                      </a>
+                    </p>
+                  ) : null}
+                </li>
+              ))
+            }
+          </ol>
+          <p>
+            <a
+              href={pjkCalculator.href}
+              rel="noopener noreferrer"
+              target="_blank">{calculatorLabel}</a
+            >
+          </p>
+        </section>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="page-inner">
+        <h2>{copy.faqTitle}</h2>
+        <p class="section-summary">{copy.faqSummary}</p>
+        <p class="disclaimer">{copy.faqDisclaimer}</p>
+        <div class="faq-list">
+          {
+            copy.faqs.map((item) => (
+              <details class="faq-item">
+                <summary>{item.question}</summary>
+                <p>{item.answer}</p>
+              </details>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>{copy.footerNote}</p>
+    <p>{copy.footerContact}</p>
+    <p>
+      <a href={copy.languageSwitchHref}>{copy.languageSwitchLabel}</a>
+      {" · "}
+      <a href="/llms.txt">llms.txt</a>
+    </p>
+  </div>
+</footer>

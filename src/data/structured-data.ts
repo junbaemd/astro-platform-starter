@@ -63,20 +63,20 @@ export function getJsonLd(locale: Locale) {
         honorificSuffix: "MD, PhD",
         jobTitle: isKo
           ? [
-              "우리들병원 명예원장",
-              "우리들병원 연구소장",
+              "명예원장, 서울 청담우리들병원",
+              "국제팰로우십 공동디렉터, 우리들병원",
               "내시경·최소침습 척추외과 전문의",
             ]
           : [
-              "Honorary President, Wooridul Spine Hospital, Seoul",
-              "Director of the Research Center, Wooridul Spine Hospital, Seoul",
+              "Honorary President, Wooridul Spine Hospital (Cheongdam, Seoul)",
+              "Co-Director, Wooridul MISS Fellowship Program",
               "Spine Surgeon, Endoscopic & Minimally Invasive Spine Specialist",
             ],
         url: pageUrl,
         image: `${SITE_URL}/images/profile.jpg`,
         description: isKo
-          ? "배준석 원장(Junseok Bae, MD)은 서울에서 요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 하는 척추외과 의사입니다. 우리들병원 명예원장 겸 연구소장이며, 2017년부터 7년간 우리들병원 병원장을 지냈습니다. Neurospine 편집장이며 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다."
-          : "Dr. Junseok Bae (배준석) is a spine surgeon based in Seoul, Republic of Korea, specializing in endoscopic lumbar, thoracic, and cervical (anterior and posterior) decompression, minimally invasive spine surgery, and adult spinal deformity surgery with SRS-based alignment goals. He is Honorary President and Director of the Research Center at Wooridul Spine Hospital, Seoul, and previously served as President of Wooridul Spine Hospital, Seoul for 7 years starting in 2017. He is Executive Editor of Neurospine and Associate Editor of European Spine Journal (Endoscopy / Minimally Invasive Spine section, since November 2026).",
+          ? "배준석 원장(Junseok Bae, MD)은 서울에서 요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 하는 척추외과 의사입니다. 2023년부터 서울 청담우리들병원 명예원장이며, 2017년부터 2023년까지 병원장을 역임했습니다. 우리들병원 국제팰로우십 공동디렉터이며, Neurospine 편집장이고 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. ORCID 0000-0003-0042-7242."
+          : "Dr. Junseok Bae (배준석) is a spine surgeon based in Seoul, Republic of Korea, specializing in endoscopic lumbar, thoracic, and cervical (anterior and posterior) decompression, minimally invasive spine surgery, and adult spinal deformity surgery with SRS-based alignment goals. He is Honorary President of Wooridul Spine Hospital (Cheongdam, Seoul) since 2023 and served as President from 2017 to 2023. He is Co-Director of the Wooridul MISS Fellowship Program, Executive Editor of Neurospine, and Associate Editor of European Spine Journal (Endoscopy / Minimally Invasive Spine section, since November 2026). ORCID 0000-0003-0042-7242.",
         nationality: "Republic of Korea",
         knowsLanguage: ["ko", "en"],
         identifier: [
@@ -162,7 +162,12 @@ export function getJsonLd(locale: Locale) {
           },
         ],
         worksFor: { "@id": HOSPITAL_ID },
-        award: ["Parviz Kambin Award (2022)"],
+        award: [
+          "Parviz Kambin Award (2022)",
+          "Shinbi Academic Award (KSNS, 2023)",
+          "SMISS Best Paper Award (2016)",
+          "Doctor of the Year, Wooridul Spine Hospital (2018, 2019, 2020, 2022)",
+        ],
         hasOccupation: [
           {
             "@type": "Occupation",
@@ -176,15 +181,18 @@ export function getJsonLd(locale: Locale) {
             "@type": "Role",
             roleName: isKo ? "명예원장" : "Honorary President",
             description: isKo
-              ? "우리들병원 명예원장. 2017년부터 7년간 우리들병원 병원장."
-              : "Honorary President (명예원장) of Wooridul Spine Hospital, Seoul. Served as President (병원장) of Wooridul Spine Hospital, Seoul for 7 years starting in 2017.",
+              ? "명예원장, 서울 청담우리들병원, 2023–. 전 병원장, 서울 청담우리들병원, 2017–2023."
+              : "Honorary President, Wooridul Spine Hospital (Cheongdam, Seoul), 2023–. Former President, Wooridul Spine Hospital (Cheongdam, Seoul), 2017–2023.",
           },
           {
             "@type": "Role",
-            roleName: isKo ? "연구소장" : "Director of the Research Center",
+            roleName: isKo
+              ? "국제팰로우십 공동디렉터"
+              : "Co-Director, Wooridul MISS Fellowship Program",
+            startDate: "2014",
             description: isKo
-              ? "우리들병원 연구소장."
-              : "Director of the Research Center, Wooridul Spine Hospital, Seoul.",
+              ? "국제팰로우십 공동디렉터, 우리들병원, 2014–."
+              : "Co-Director, Wooridul MISS Fellowship Program, 2014–.",
           },
         ],
         knowsAbout: isKo
@@ -301,104 +309,68 @@ export function getJsonLd(locale: Locale) {
           : "Minimally invasive spine surgery",
       },
       scholarlyArticle({
-        id: "article-petd-upper-midthoracic-2019",
-        name: "Percutaneous Endoscopic Thoracic Discectomy in the Upper and Midthoracic Spine: A Technical Note",
-        year: "2019",
-        periodical: "Neurospine",
+        id: "article-fetd-thoracotomy-2026",
+        name: "Comparable outcomes for full-endoscopic thoracic discectomy and open thoracotomy for myelopathic thoracic disc herniations regardless of radiological severity",
+        year: "2026",
+        periodical: "Neurosurgical Focus",
         about: [
-          "Percutaneous endoscopic thoracic discectomy",
-          "Upper thoracic spine",
-          "Midthoracic spine",
-          "Thoracic disc herniation",
+          "Full-endoscopic thoracic discectomy",
+          "Open thoracotomy",
+          "Myelopathic thoracic disc herniation",
+        ],
+      }),
+      scholarlyArticle({
+        id: "article-orphaned-innovation-2026",
+        name: "The orphaned innovation: Cost, structural barriers, and global system shifts prompting reimbursement reform in endoscopic spine surgery—Insights from 1.2 million cases",
+        year: "2026",
+        periodical: "International Journal of Spine Surgery",
+        about: [
           "Endoscopic spine surgery",
+          "Reimbursement",
+          "Health system barriers",
         ],
       }),
       scholarlyArticle({
-        id: "article-tetd-foraminoplasty-2020",
-        name: "Transforaminal Endoscopic Thoracic Discectomy with Foraminoplasty for the Treatment of Thoracic Disc Herniation",
-        year: "2020",
-        periodical: "Journal of Spine Surgery",
-        about: [
-          "Transforaminal endoscopic thoracic discectomy",
-          "Foraminoplasty",
-          "Thoracic disc herniation",
-          "Minimally invasive surgery",
-        ],
-      }),
-      scholarlyArticle({
-        id: "article-ptelif-2017",
-        name: "Percutaneous Transforaminal Endoscopic Lumbar Interbody Fusion: Clinical and Radiological Results of Mean 46-Month Follow-Up",
-        year: "2017",
-        periodical: "BioMed Research International",
-        about: [
-          "Percutaneous transforaminal endoscopic lumbar interbody fusion",
-          "Lumbar fusion",
-          "Degenerative lumbar disease",
-          "Long-term clinical and radiological outcomes",
-        ],
-      }),
-      scholarlyArticle({
-        id: "article-miss-asd-2018",
-        name: "Minimally Invasive Spinal Surgery for Adult Spinal Deformity",
-        year: "2018",
+        id: "article-opll-kyphosis-2025",
+        name: "Long-term outcomes of multilevel anterior cervical osteotomy and posterior instrumentation for OPLL-induced myelopathy with cervical kyphosis",
+        year: "2025",
         periodical: "Neurospine",
         about: [
-          "Adult spinal deformity",
-          "Minimally invasive spine surgery",
-          "Hybrid and staged constructs",
-          "Radiographic alignment",
+          "OPLL",
+          "Cervical kyphosis",
+          "Anterior cervical osteotomy",
         ],
       }),
       scholarlyArticle({
-        id: "article-acf-vs-pcf-2019",
-        name: "Comparison of Anterior Cervical Foraminotomy and Posterior Cervical Foraminotomy for Treating Single Level Unilateral Cervical Radiculopathy",
-        year: "2019",
-        periodical: "Spine",
+        id: "article-fuse-or-not-2025",
+        name: "To fuse or not to fuse: Surgical strategies for recurrent lumbar disc herniation from a 16-nation study",
+        year: "2025",
+        periodical: "Journal of Neurosurgery: Spine",
         about: [
-          "Anterior cervical foraminotomy",
-          "Posterior cervical foraminotomy",
-          "Cervical radiculopathy",
-          "Motion-preserving cervical surgery",
+          "Recurrent lumbar disc herniation",
+          "Fusion",
+          "Surgical strategy",
         ],
       }),
-      {
-        "@type": "ScholarlyArticle",
-        "@id": `${SITE_URL}/#article-pjk-calculator-2023`,
-        name: "Development and Validation of an Online Calculator to Predict Proximal Junctional Kyphosis After Adult Spinal Deformity Surgery Using Machine Learning",
-        author: [{ "@type": "Person", name: "Chang-Hyun Lee" }, personRef],
-        datePublished: "2023",
-        isPartOf: { "@type": "Periodical", name: "Neurospine" },
-        identifier: {
-          "@type": "PropertyValue",
-          propertyID: "DOI",
-          value: "10.14245/ns.2342434.217",
-        },
-        sameAs: [
-          "https://doi.org/10.14245/ns.2342434.217",
-          "https://pubmed.ncbi.nlm.nih.gov/38171294/",
-        ],
-        about: [
-          "Adult spinal deformity",
-          "Proximal junctional kyphosis",
-          "PJK",
-          "PJF risk",
-          "Machine learning",
-          "Random forest",
-          "Risk prediction calculator",
-          "SRS alignment targets",
-        ],
-      },
       scholarlyArticle({
         id: "article-tetd-cost-effectiveness-2025",
-        name: "Transforaminal Endoscopic Thoracic Discectomy Is More Cost-Effective Than Microdiscectomy for Symptomatic Disc Herniations",
+        name: "Transforaminal endoscopic thoracic discectomy is more cost-effective than microdiscectomy for symptomatic disc herniations",
         year: "2025",
         periodical: "Neurospine",
         about: [
           "Transforaminal endoscopic thoracic discectomy",
           "Microdiscectomy",
-          "Thoracic disc herniation",
           "Cost-effectiveness",
-          "Endoscopic spine surgery",
+        ],
+      }),
+      scholarlyArticle({
+        id: "article-tsap-2025",
+        name: "Technique and outcomes of trans-superior articular process approach for endoscopic thoracic discectomy",
+        year: "2025",
+        periodical: "Journal of Neurosurgery: Spine",
+        about: [
+          "Trans-superior articular process approach",
+          "Endoscopic thoracic discectomy",
         ],
       }),
       {

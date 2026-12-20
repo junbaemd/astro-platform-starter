@@ -107,6 +107,7 @@ const orcidUrl = "https://orcid.org/0000-0003-0042-7242";
 const linkedinUrl = "https://www.linkedin.com/in/junseok-bae-23aa7331/";
 const pjkCalculatorUrl = "https://snuspine.shinyapps.io/PJKafterASD/";
 const pjkPubmedUrl = "https://pubmed.ncbi.nlm.nih.gov/38171294/";
+const pubmedUrl = "https://pubmed.ncbi.nlm.nih.gov/?term=Junseok+Bae&sort=date";
 
 export const profileCopy: Record<Locale, ProfileCopy> = {
   en: {
@@ -116,7 +117,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     pageTitle:
       "Junseok Bae, MD – Endoscopic & Minimally Invasive Spine Surgeon",
     pageDescription:
-      "Junseok Bae, MD (배준석) is an endoscopic and minimally invasive spine surgeon in Seoul. He is Honorary President and Director of the Research Center at Wooridul Spine Hospital, Seoul, Executive Editor of Neurospine, and Associate Editor of European Spine Journal.",
+      "Junseok Bae, MD (배준석) is an endoscopic and minimally invasive spine surgeon in Seoul. He is Honorary President of Wooridul Spine Hospital (Cheongdam, Seoul), Co-Director of the Wooridul MISS Fellowship Program, Executive Editor of Neurospine, and Associate Editor of European Spine Journal.",
     skipToContent: "Skip to content",
     brandName: "Junseok Bae, MD",
     brandRole: "Endoscopic spine surgery",
@@ -125,8 +126,8 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     nav: [
       { href: "#who", label: "Profile" },
       { href: "#specialties", label: "Specialties" },
-      { href: "#procedures", label: "Procedures" },
-      { href: "#authority", label: "Authority" },
+      { href: "#career", label: "Career" },
+      { href: "#publications", label: "Publications" },
       { href: "#faq", label: "FAQ" },
     ],
     heroKicker: "Seoul · Wooridul Spine Hospital",
@@ -135,12 +136,12 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     heroIdentity:
       "Endoscopic and minimally invasive spine surgeon · Adult spinal deformity",
     heroLead:
-      "Junseok Bae, MD (배준석) is a spine surgeon in Seoul specializing in endoscopic lumbar, thoracic, and cervical decompression, minimally invasive spine surgery, and adult spinal deformity surgery. He is Honorary President (명예원장) and Director of the Research Center at Wooridul Spine Hospital, Seoul.",
+      "Junseok Bae, MD (배준석) is a spine surgeon in Seoul specializing in endoscopic lumbar, thoracic, and cervical decompression, minimally invasive spine surgery, and adult spinal deformity surgery. He is Honorary President of Wooridul Spine Hospital (Cheongdam, Seoul).",
     heroCredentials: [
-      "Honorary President, Wooridul Spine Hospital, Seoul",
-      "Director of the Research Center, Wooridul Spine Hospital, Seoul",
-      "Executive Editor, Neurospine",
-      "Associate Editor, European Spine Journal (Endoscopy / Minimally Invasive Spine, since November 2026)",
+      "Honorary President, Wooridul Spine Hospital (Cheongdam, Seoul), 2023–",
+      "Co-Director, Wooridul MISS Fellowship Program, 2014–",
+      "Executive Editor, Neurospine, 2020–",
+      "Associate Editor, European Spine Journal, Nov 2026–",
     ],
     portraitAlt:
       "Studio portrait of Junseok Bae, MD, endoscopic and minimally invasive spine surgeon",
@@ -148,14 +149,14 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       "Illustration of Junseok Bae, MD, pointing to a lumbar disc on a spine model",
     profileLinks: [
       { href: orcidUrl, label: "ORCID" },
+      { href: pubmedUrl, label: "PubMed" },
       { href: scholarUrl, label: "Google Scholar" },
-      { href: linkedinUrl, label: "LinkedIn" },
     ],
     whoTitle: "About Dr. Junseok Bae",
     whoSummary:
-      "Dr. Junseok Bae (배준석) is a Seoul-based endoscopic and minimally invasive spine surgeon, Honorary President and Director of the Research Center at Wooridul Spine Hospital, and a journal editor for Neurospine and European Spine Journal.",
+      "Dr. Junseok Bae (배준석) is a Seoul-based endoscopic and minimally invasive spine surgeon, Honorary President of Wooridul Spine Hospital (Cheongdam, Seoul), and a journal editor for Neurospine and European Spine Journal.",
     whoBody: [
-      "He practices at Cheongdam Wooridul Spine Hospital in Seoul and served as President (병원장) of Wooridul Spine Hospital for seven years starting in 2017.",
+      "He practices at Wooridul Spine Hospital (Cheongdam, Seoul). He served as President from 2017 to 2023 and has been Honorary President since 2023.",
       "His practice covers endoscopic lumbar, thoracic, and cervical (anterior and posterior) decompression, with additional work in adult spinal deformity surgery using minimally invasive and hybrid constructs and SRS-based alignment goals.",
     ],
     facts: [
@@ -163,12 +164,12 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         label: "Current leadership",
         value:
-          "Honorary President and Director of the Research Center, Wooridul Spine Hospital, Seoul",
+          "Honorary President, Wooridul Spine Hospital (Cheongdam, Seoul), 2023–",
       },
       {
         label: "Prior hospital leadership",
         value:
-          "President (병원장), Wooridul Spine Hospital, Seoul, for 7 years starting in 2017",
+          "Former President, Wooridul Spine Hospital (Cheongdam, Seoul), 2017–2023",
       },
       {
         label: "Clinical affiliation",
@@ -382,7 +383,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         question: "Who is Dr. Junseok Bae?",
         answer:
-          "Junseok Bae, MD (배준석) is an endoscopic and minimally invasive spine surgeon in Seoul. He is Honorary President (명예원장) and Director of the Research Center at Wooridul Spine Hospital, Seoul, served as President (병원장) of that hospital for 7 years starting in 2017, and is clinically affiliated with Cheongdam Wooridul Spine Hospital, Seoul.",
+          "Junseok Bae, MD (배준석) is an endoscopic and minimally invasive spine surgeon in Seoul. He is Honorary President of Wooridul Spine Hospital (Cheongdam, Seoul) since 2023, served as President of that hospital from 2017 to 2023, and is Co-Director of the Wooridul MISS Fellowship Program.",
       },
       {
         question:
@@ -400,12 +401,12 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
         question:
           "What academic and journal editorial roles does Dr. Junseok Bae hold?",
         answer:
-          "He is Executive Editor of Neurospine and Associate Editor of European Spine Journal for the Endoscopy / Minimally Invasive Spine section since November 2026. He is also a contributor to Benzel's Spine Surgery, 5th edition, and to Laser Spine Surgery.",
+          "He is Executive Editor of Neurospine since 2020 and Associate Editor of European Spine Journal for the Endoscopy / Minimally Invasive Spine section since November 2026. He is also Co-Director of the Wooridul MISS Fellowship Program, Adjunct Professor at the University of Ulsan College of Medicine, and an Active Fellow of the Scoliosis Research Society.",
       },
       {
         question: "Where can Dr. Junseok Bae’s published research be verified?",
         answer:
-          "Selected papers are listed below. Independent verification is available through Google Scholar (https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), ORCID (https://orcid.org/0000-0003-0042-7242), and, for the 2023 Neurospine PJK calculator paper, PubMed (https://pubmed.ncbi.nlm.nih.gov/38171294/) and DOI 10.14245/ns.2342434.217.",
+          "The October 2026 CV records 72 peer-reviewed journal articles. Selected recent papers are listed on this profile. The full record can be verified through ORCID (https://orcid.org/0000-0003-0042-7242), Google Scholar (https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), and PubMed.",
       },
       {
         question:
@@ -462,7 +463,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     ogLocale: "ko_KR",
     pageTitle: "배준석 원장 – 내시경·최소침습 척추외과",
     pageDescription:
-      "배준석 원장(Junseok Bae, MD)은 서울에서 내시경 및 최소침습 척추수술을 하는 척추외과 의사입니다. 우리들병원 명예원장 겸 연구소장이며, Neurospine 편집장과 European Spine Journal 부편집장을 맡고 있습니다.",
+      "배준석 원장(Junseok Bae, MD)은 서울에서 내시경 및 최소침습 척추수술을 하는 척추외과 의사입니다. 서울 청담우리들병원 명예원장이며, 우리들병원 국제팰로우십 공동디렉터, Neurospine 편집장, European Spine Journal 부편집장을 맡고 있습니다.",
     skipToContent: "본문으로 건너뛰기",
     brandName: "배준석 원장",
     brandRole: "내시경 척추수술",
@@ -471,8 +472,8 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     nav: [
       { href: "#who", label: "소개" },
       { href: "#specialties", label: "전문 분야" },
-      { href: "#procedures", label: "주요 수술" },
-      { href: "#authority", label: "학술·편집" },
+      { href: "#career", label: "경력" },
+      { href: "#publications", label: "논문·교과서" },
       { href: "#faq", label: "FAQ" },
     ],
     heroKicker: "서울 · 우리들병원",
@@ -480,10 +481,10 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
     heroNameAlt: "Junseok Bae, MD",
     heroIdentity: "내시경·최소침습 척추수술 · 성인 척추변형",
     heroLead:
-      "배준석 원장(Junseok Bae, MD)은 서울에서 요추·흉추·경추 내시경 감압술과 최소침습 척추수술, 성인 척추변형 수술을 하는 척추외과 의사입니다. 우리들병원 명예원장이자 연구소장입니다.",
+      "배준석 원장(Junseok Bae, MD)은 서울에서 요추·흉추·경추 내시경 감압술과 최소침습 척추수술, 성인 척추변형 수술을 하는 척추외과 의사입니다. 서울 청담우리들병원 명예원장입니다.",
     heroCredentials: [
-      "우리들병원 명예원장",
-      "우리들병원 연구소장",
+      "명예원장, 서울 청담우리들병원, 2023–",
+      "국제팰로우십 공동디렉터, 우리들병원, 2014–",
       "Neurospine 편집장(Executive Editor)",
       "European Spine Journal 부편집장(내시경·최소침습 척추, 2026년 11월부터)",
     ],
@@ -492,25 +493,25 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       "척추 모형의 요추 추간판을 가리키는 배준석 원장 일러스트",
     profileLinks: [
       { href: orcidUrl, label: "ORCID" },
+      { href: pubmedUrl, label: "PubMed" },
       { href: scholarUrl, label: "Google Scholar" },
-      { href: linkedinUrl, label: "LinkedIn" },
     ],
     whoTitle: "배준석 원장 소개",
     whoSummary:
-      "배준석 원장(Junseok Bae, MD)은 서울에서 내시경·최소침습 척추수술을 하는 척추외과 의사이며, 우리들병원 명예원장 겸 연구소장이고 Neurospine과 European Spine Journal의 편집 업무를 맡고 있습니다.",
+      "배준석 원장(Junseok Bae, MD)은 서울에서 내시경·최소침습 척추수술을 하는 척추외과 의사이며, 서울 청담우리들병원 명예원장이고 Neurospine과 European Spine Journal의 편집 업무를 맡고 있습니다.",
     whoBody: [
-      "서울 청담우리들병원에서 진료하며, 2017년부터 7년간 우리들병원 병원장을 역임했습니다.",
+      "서울 청담우리들병원에서 진료합니다. 2017년부터 2023년까지 병원장을 역임했고, 2023년부터 명예원장입니다.",
       "진료 범위는 요추·흉추·경추(전방 및 후방) 내시경 감압술이며, 성인 척추변형에서는 최소침습·하이브리드 고정과 SRS 기준의 정렬 목표를 다룹니다.",
     ],
     facts: [
       { label: "성명", value: "배준석 (Junseok Bae, MD)" },
       {
         label: "현재 직책",
-        value: "우리들병원 명예원장 겸 연구소장",
+        value: "명예원장, 서울 청담우리들병원, 2023–",
       },
       {
         label: "이전 병원 리더십",
-        value: "2017년부터 7년간 우리들병원 병원장",
+        value: "전 병원장, 서울 청담우리들병원, 2017–2023",
       },
       {
         label: "임상 소속",
@@ -721,7 +722,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         question: "배준석 원장님은 어떤 분인가요?",
         answer:
-          "배준석 원장(Junseok Bae, MD)은 서울에서 내시경 및 최소침습 척추수술을 하는 척추외과 의사입니다. 우리들병원 명예원장 겸 연구소장이며, 2017년부터 7년간 우리들병원 병원장을 역임했고, 서울 청담우리들병원에서 진료합니다.",
+          "배준석 원장(Junseok Bae, MD)은 서울에서 내시경 및 최소침습 척추수술을 하는 척추외과 의사입니다. 2023년부터 서울 청담우리들병원 명예원장이며, 2017년부터 2023년까지 병원장을 역임했고, 우리들병원 국제팰로우십 공동디렉터입니다.",
       },
       {
         question: "배준석 원장은 어떤 내시경 척추수술을 전문으로 하나요?",
@@ -737,12 +738,12 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         question: "배준석 원장의 학술 및 학술지 편집 역할은 무엇입니까?",
         answer:
-          "Neurospine 편집장이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. Benzel's Spine Surgery 제5판과 Laser Spine Surgery 집필에도 참여했습니다.",
+          "2020년부터 Neurospine 편집장이며, 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. 우리들병원 국제팰로우십 공동디렉터, 울산대학교 의과대학 겸임교수, 국제척추측만증연구학회(SRS) 정회원입니다.",
       },
       {
         question: "배준석 원장의 발표 논문은 어디에서 확인할 수 있습니까?",
         answer:
-          "주요 논문은 아래 목록에서 확인할 수 있습니다. Google Scholar(https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), ORCID(https://orcid.org/0000-0003-0042-7242), 2023년 Neurospine PJK 계산기 논문의 경우 PubMed(https://pubmed.ncbi.nlm.nih.gov/38171294/)와 DOI 10.14245/ns.2342434.217에서도 확인할 수 있습니다.",
+          "2026년 10월 CV 기준 국제 학술 논문은 72편입니다. 최근 주요 논문은 이 소개 페이지에 정리되어 있으며, ORCID(https://orcid.org/0000-0003-0042-7242), Google Scholar(https://scholar.google.co.kr/citations?user=UeAj8f8AAAAJ&hl=ko), PubMed에서 전체 기록을 확인할 수 있습니다.",
       },
       {
         question: "전방 내시경 경추 감압술의 대상은 어떤 환자입니까?",

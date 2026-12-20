@@ -1,5 +1,6 @@
 ---
-import { pjkCalculator, profileCopy } from "../../data/profile";
+import { editorialCopy, pubmedRecordUrl } from "../../data/editorial";
+import { profileCopy } from "../../data/profile";
 import type { Locale } from "../../data/site";
 
 interface Props {
@@ -8,53 +9,12 @@ interface Props {
 
 const { locale } = Astro.props;
 const copy = profileCopy[locale];
-const calculatorLabel =
-  locale === "ko" ? pjkCalculator.labelKo : pjkCalculator.labelEn;
-
-const specialtyRegions =
-  locale === "ko"
-    ? ["요추", "흉추", "경추", "경추", "변형"]
-    : ["Lumbar", "Thoracic", "Cervical", "Cervical", "Deformity"];
-
-const prestige =
-  locale === "ko"
-    ? [
-        {
-          meta: "병원 리더십",
-          title: "우리들병원 명예원장 · 연구소장",
-        },
-        {
-          meta: "학술지 편집",
-          title: "Neurospine 편집장",
-        },
-        {
-          meta: "학술지 편집",
-          title: "European Spine Journal 부편집장",
-        },
-        {
-          meta: "수상",
-          title: "Parviz Kambin Award (2022)",
-        },
-      ]
-    : [
-        {
-          meta: "Hospital leadership",
-          title: "Honorary President · Research Center Director",
-        },
-        {
-          meta: "Journal editor",
-          title: "Executive Editor, Neurospine",
-        },
-        {
-          meta: "Journal editor",
-          title: "Associate Editor, European Spine Journal",
-        },
-        {
-          meta: "Award",
-          title: "Parviz Kambin Award (2022)",
-        },
-      ];
+const editorial = editorialCopy[locale];
+const eyebrow =
+  locale === "ko" ? "내시경 척추외과 · 서울" : "Endoscopic Spine Surgeon · Seoul";
 ---
+
+<div class="read-progress" data-progress aria-hidden="true"></div>
 
 <header class="site-header">
   <div class="header-inner">
@@ -88,13 +48,15 @@ const prestige =
   <article>
     <section class="hero">
       <div class="page-inner hero-grid">
-        <div class="hero-copy">
-          <p class="kicker">{copy.heroKicker}</p>
-          <h1>{copy.heroName}</h1>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">{eyebrow}</p>
+          <h1>
+            {copy.heroName}
+            <em>{copy.heroIdentity}</em>
+          </h1>
           <p class="hero-alt">{copy.heroNameAlt}</p>
-          <p class="hero-identity">{copy.heroIdentity}</p>
           <p class="hero-lead">{copy.heroLead}</p>
-          <ul class="credential-grid">
+          <ul class="role-pills">
             {copy.heroCredentials.map((item) => <li>{item}</li>)}
           </ul>
           <ul class="profile-links">
@@ -109,7 +71,7 @@ const prestige =
             }
           </ul>
         </div>
-        <figure class="portrait-frame">
+        <figure class="portrait-stage reveal">
           <picture>
             <source srcset="/images/profile.webp" type="image/webp" />
             <img
@@ -121,188 +83,204 @@ const prestige =
           </picture>
         </figure>
       </div>
+      <div class="page-inner impact-strip" data-impact>
+        {
+          editorial.impact.map((item) => (
+            <div class="impact-item">
+              <strong data-count={item.value}>{item.value}</strong>
+              <span>{item.label}</span>
+            </div>
+          ))
+        }
+      </div>
     </section>
 
-    <section class="section section-light" id="who">
-      <div class="page-inner">
-        <h2>{copy.whoTitle}</h2>
-        <p class="section-summary">{copy.whoSummary}</p>
-        <div class="prose">
-          {copy.whoBody.map((paragraph) => <p>{paragraph}</p>)}
+    <section class="marquee" aria-label={locale === "ko" ? "소속 및 학술지" : "Affiliations and journals"}>
+      <div class="marquee-track" data-marquee>
+        {
+          [...editorial.marquee, ...editorial.marquee].map((item) => (
+            <span>{item}</span>
+          ))
+        }
+      </div>
+      <button
+        class="marquee-toggle"
+        type="button"
+        data-marquee-toggle
+        data-pause={editorial.marqueePause}
+        data-play={editorial.marqueePlay}
+      >
+        {editorial.marqueePause}
+      </button>
+    </section>
+
+    <section class="section section-ivory" id="who">
+      <div class="page-inner about-grid">
+        <div class="reveal">
+          <h2>{copy.whoTitle}</h2>
+          <p class="section-summary">{copy.whoSummary}</p>
+          <div class="prose">
+            {copy.whoBody.map((paragraph) => <p>{paragraph}</p>)}
+          </div>
         </div>
-        <div class="fact-bento">
+        <dl class="fact-index reveal">
           {
             copy.facts.map((fact) => (
-              <article class="fact-card">
-                <div class="fact-label">{fact.label}</div>
-                <p>{fact.value}</p>
-              </article>
+              <div>
+                <dt>{fact.label}</dt>
+                <dd>{fact.value}</dd>
+              </div>
             ))
           }
-        </div>
+        </dl>
       </div>
     </section>
 
-    <section class="section section-white" id="specialties">
+    <section class="section section-stone" id="specialties">
       <div class="page-inner">
-        <h2>{copy.specialtiesTitle}</h2>
-        <p class="section-summary">{copy.specialtiesSummary}</p>
-        <div class="bento">
-          {
-            copy.specialties.map((item, index) => (
-              <section class="bento-card">
-                <span class="region-chip">
-                  <svg viewBox="0 0 16 16" aria-hidden="true">
-                    <circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
-                    <circle cx="8" cy="8" r="2" fill="currentColor"></circle>
-                  </svg>
-                  {specialtyRegions[index]}
-                </span>
-                <h3>{item.title}</h3>
-                <p>{item.summary}</p>
-                <ul class="item-list">
-                  {item.items.map((entry) => (
-                    <li>{entry}</li>
-                  ))}
-                </ul>
-              </section>
-            ))
-          }
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-light" id="procedures">
-      <div class="page-inner">
-        <h2>{copy.proceduresTitle}</h2>
-        <p class="section-summary">{copy.proceduresSummary}</p>
-        <div class="procedure-bento">
-          {
-            copy.procedures.map((item) => (
-              <section class="procedure-card">
-                <p class="meta">{item.bodyLocation}</p>
-                <h3>{item.name}</h3>
-                <p>{item.summary}</p>
-              </section>
-            ))
-          }
-        </div>
-      </div>
-    </section>
-
-    <section class="section authority-band" id="authority">
-      <div class="page-inner">
-        <h2>{copy.authorityTitle}</h2>
-        <p class="section-summary">{copy.authoritySummary}</p>
-        <div class="prestige-grid">
-          {
-            prestige.map((item) => (
-              <article class="prestige-card">
-                <p class="meta">{item.meta}</p>
-                <h3>{item.title}</h3>
-              </article>
-            ))
-          }
-        </div>
-        <div class="authority-bento">
-          <section class="authority-card">
-            <h3>{copy.editorialHeading}</h3>
-            <ul class="item-list">
-              {copy.editorialRoles.map((item) => <li>{item}</li>)}
-            </ul>
-          </section>
-          <section class="authority-card">
-            <h3>{copy.societiesHeading}</h3>
-            <ul class="item-list">
-              {copy.societies.map((item) => <li>{item}</li>)}
-            </ul>
-          </section>
-          <section class="authority-card">
-            <h3>{copy.teachingHeading}</h3>
-            <ul class="item-list">
-              {copy.teaching.map((item) => <li>{item}</li>)}
-            </ul>
-          </section>
-          <section class="authority-card">
-            <h3>{copy.awardsHeading}</h3>
-            <ul class="item-list">
-              {copy.awards.map((item) => <li>{item}</li>)}
-            </ul>
-          </section>
-        </div>
-
-        <section>
-          <h3>{copy.textbooksHeading}</h3>
-          <ul class="textbook-list">
+        <h2>{editorial.explorerTitle}</h2>
+        <p class="section-summary">{editorial.explorerSummary}</p>
+        <div class="explorer" data-explorer>
+          <div class="explorer-rail">
+            <div class="tablist" role="tablist" aria-label={editorial.explorerTitle}>
+              {
+                editorial.regions.map((region, index) => (
+                  <button
+                    class:list={["tab", { "is-active": index === 0 }]}
+                    type="button"
+                    role="tab"
+                    id={`tab-${region.id}`}
+                    aria-controls={`panel-${region.id}`}
+                    aria-selected={index === 0 ? "true" : "false"}
+                    data-panel={region.id}
+                  >
+                    <span>{region.index}</span>
+                    {region.tab}
+                  </button>
+                ))
+              }
+            </div>
+            <figure class="explorer-figure">
+              <picture>
+                <source srcset="/images/spine-illustration.webp" type="image/webp" />
+                <img
+                  src="/images/spine-illustration.png"
+                  alt={copy.illustrationAlt}
+                  width="1254"
+                  height="1254"
+                />
+              </picture>
+            </figure>
+          </div>
+          <div class="explorer-panels">
             {
-              copy.textbooks.map((item) => (
-                <li class="textbook-card">
-                  <strong>{item.title}.</strong> {item.detail}
-                </li>
-              ))
-            }
-          </ul>
-        </section>
-
-        <section>
-          <h3>{copy.publicationsHeading}</h3>
-          <p class="section-summary">{copy.publicationsIntro}</p>
-          <ol class="pub-list">
-            {
-              copy.publications.map((item) => (
-                <li class="pub-item">
-                  <p class="meta">{item.meta}</p>
-                  <h3>{item.title}</h3>
-                  <p>{item.summary}</p>
-                  {item.href && item.hrefLabel ? (
-                    <p>
-                      <a href={item.href} rel="noopener noreferrer" target="_blank">
-                        {item.hrefLabel}
-                      </a>
-                    </p>
-                  ) : null}
-                </li>
-              ))
-            }
-          </ol>
-          <p>
-            <a
-              href={pjkCalculator.href}
-              rel="noopener noreferrer"
-              target="_blank">{calculatorLabel}</a
-            >
-          </p>
-        </section>
-      </div>
-    </section>
-
-    <section class="section section-white" id="faq">
-      <div class="page-inner">
-        <h2>{copy.faqTitle}</h2>
-        <p class="section-summary">{copy.faqSummary}</p>
-        <p class="disclaimer">{copy.faqDisclaimer}</p>
-        <div class="faq-layout">
-          <figure class="illustration-panel">
-            <picture>
-              <source srcset="/images/spine-illustration.webp" type="image/webp" />
-              <img
-                src="/images/spine-illustration.png"
-                alt={copy.illustrationAlt}
-                width="1254"
-                height="1254"
-              />
-            </picture>
-          </figure>
-          <div class="faq-panel faq-list">
-            {
-              copy.faqs.map((item) => (
-                <details class="faq-item">
-                  <summary>{item.question}</summary>
-                  <p>{item.answer}</p>
-                </details>
+              editorial.regions.map((region, index) => (
+                <section
+                  class:list={["explorer-panel", { "is-active": index === 0 }]}
+                  role="tabpanel"
+                  id={`panel-${region.id}`}
+                  aria-labelledby={`tab-${region.id}`}
+                  data-panel={region.id}
+                >
+                  <p class="panel-index">{region.index}</p>
+                  <h3>{region.title}</h3>
+                  <p>{region.focus}</p>
+                  <ul>
+                    {region.procedures.map((item) => (
+                      <li>{item}</li>
+                    ))}
+                  </ul>
+                  <p class="philosophy">{region.philosophy}</p>
+                </section>
               ))
             }
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ivory" id="career">
+      <div class="page-inner career-grid">
+        <div class="career-sticky reveal">
+          <h2>{editorial.careerTitle}</h2>
+          <p class="section-summary">{editorial.careerSummary}</p>
+          <ul class="badge-row">
+            {editorial.badges.map((badge) => <li>{badge}</li>)}
+          </ul>
+        </div>
+        <ol class="timeline" data-timeline>
+          <span class="timeline-line" data-timeline-line></span>
+          {
+            editorial.timeline.map((item) => (
+              <li class="reveal">
+                <span>{item.year}</span>
+                <p>{item.title}</p>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-ink" id="publications">
+      <div class="page-inner">
+        <h2>{editorial.textbooksTitle}</h2>
+        <ol class="editorial-rows">
+          {
+            editorial.textbooks.map((item) => (
+              <li class="reveal">
+                <span>{item.year}</span>
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.meta}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+
+        <h2>{editorial.papersTitle}</h2>
+        <p class="section-summary">{editorial.papersIntro}</p>
+        <ol class="editorial-rows">
+          {
+            editorial.papers.map((item) => (
+              <li class="reveal">
+                <span>{item.year}</span>
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.meta}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+        <p>
+          <a href={pubmedRecordUrl} rel="noopener noreferrer" target="_blank"
+            >{editorial.fullRecordLabel}</a
+          >
+        </p>
+
+        <h2>{editorial.honorsTitle}</h2>
+        <ul class="honor-list">
+          {editorial.honors.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-ivory" id="faq">
+      <div class="page-inner faq-wrap">
+        <h2>{copy.faqTitle}</h2>
+        <p class="section-summary">{copy.faqSummary}</p>
+        <p class="disclaimer">{copy.faqDisclaimer}</p>
+        <div class="faq-list">
+          {
+            copy.faqs.map((item) => (
+              <details class="faq-item">
+                <summary>{item.question}</summary>
+                <p>{item.answer}</p>
+              </details>
+            ))
+          }
         </div>
       </div>
     </section>
@@ -320,3 +298,5 @@ const prestige =
     </p>
   </div>
 </footer>
+
+<script is:inline src="/js/profile.js" defer></script>

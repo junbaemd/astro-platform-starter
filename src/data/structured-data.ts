@@ -201,9 +201,20 @@ export function getJsonLd(locale: Locale) {
         worksFor: { "@id": HOSPITAL_ID },
         award: [
           "Parviz Kambin Award (2022)",
+          isKo
+            ? "WSC 최우수 논문상 (제1회 World Spinoscopy Congress · 제25회 KOMISS 심포지엄, 2026)"
+            : "WSC Best Paper Award (1st World Spinoscopy Congress & 25th KOMISS Symposium, 2026)",
+          isKo
+            ? "전내시경 척추수술 5,000례 이상 달성 기념 트로피 (joimax)"
+            : "5,000+ Full Endoscopic Spine Surgeries Milestone Recognition (joimax)",
           "Shinbi Academic Award (KSNS, 2023)",
           "SMISS Best Paper Award (2016)",
           "Doctor of the Year, Wooridul Spine Hospital (2018, 2019, 2020, 2022)",
+        ],
+        subjectOf: [
+          { "@id": `${SITE_URL}/#image-parviz-kambin-award-2022` },
+          { "@id": `${SITE_URL}/#image-endoscopic-5000-cases-trophy` },
+          { "@id": `${SITE_URL}/#image-wsc-best-paper-award-2026` },
         ],
         hasOccupation: [
           {
@@ -340,6 +351,53 @@ export function getJsonLd(locale: Locale) {
         procedureType: isKo
           ? "최소침습 척추수술"
           : "Minimally invasive spine surgery",
+      },
+      {
+        "@type": "ImageObject",
+        "@id": `${SITE_URL}/#image-parviz-kambin-award-2022`,
+        url: `${SITE_URL}/images/parviz-kambin-award-2022.webp`,
+        contentUrl: `${SITE_URL}/images/parviz-kambin-award-2022.webp`,
+        encodingFormat: "image/webp",
+        width: 1152,
+        height: 864,
+        name: isKo ? "파비즈 캄빈상 (2022)" : "Parviz Kambin Award (2022)",
+        caption: isKo
+          ? "내시경 척추수술 분야의 학술·교육적 공로를 인정받아 싱가포르 PASMISS 2022(ESPINEA·joimax®)에서 수상한 트로피와 상장입니다."
+          : "Trophy and certificate from PASMISS 2022 / ESPINEA (Singapore), inaugurated and sponsored by joimax® in recognition of scientific and educational dedication to endoscopic spinal surgery.",
+        representativeOfPage: false,
+        about: { "@id": PERSON_ID },
+      },
+      {
+        "@type": "ImageObject",
+        "@id": `${SITE_URL}/#image-endoscopic-5000-cases-trophy`,
+        url: `${SITE_URL}/images/endoscopic-5000-cases-trophy.webp`,
+        contentUrl: `${SITE_URL}/images/endoscopic-5000-cases-trophy.webp`,
+        encodingFormat: "image/webp",
+        width: 1152,
+        height: 864,
+        name: isKo
+          ? "내시경 척추수술 5,000례 이상 달성"
+          : "5,000+ Full Endoscopic Spine Surgeries",
+        caption: isKo
+          ? "1,000례에 이어 5,000례 이상의 전내시경 척추수술 임상 성과를 기념해 joimax®에서 수여한 황금 내시경 트로피와 축하카드입니다."
+          : "Golden endoscope milestone trophy and congratulatory card from joimax® recognizing over 5,000 full-endoscopic spine procedures (following the 1,000-case milestone).",
+        representativeOfPage: false,
+        about: { "@id": PERSON_ID },
+      },
+      {
+        "@type": "ImageObject",
+        "@id": `${SITE_URL}/#image-wsc-best-paper-award-2026`,
+        url: `${SITE_URL}/images/wsc-best-paper-award-2026.webp`,
+        contentUrl: `${SITE_URL}/images/wsc-best-paper-award-2026.webp`,
+        encodingFormat: "image/webp",
+        width: 1152,
+        height: 864,
+        name: isKo ? "WSC 최우수 논문상 (2026)" : "WSC Best Paper Award (2026)",
+        caption: isKo
+          ? "2026년 11월 27–28일 인천 송도컨벤시아에서 열린 제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄에서 수상한 Best Paper Award 상장입니다."
+          : "Certificate presented at the 1st World Spinoscopy Congress & 25th KOMISS Symposium (November 27–28, 2026, Songdo ConvensiA, Incheon, Korea).",
+        representativeOfPage: false,
+        about: { "@id": PERSON_ID },
       },
       ...SPRINGER_BOOKS.map((book) => ({
         "@type": "Book",

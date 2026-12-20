@@ -383,6 +383,46 @@ h1 em {
 }
 
 .career-sticky { align-self: start; }
+
+.honors-visuals {
+  margin-top: 2.8rem;
+  padding-top: 2.2rem;
+  border-top: 1px solid var(--line);
+}
+.honors-gallery {
+  display: grid;
+  gap: 2.2rem 2.4rem;
+}
+.honor-figure {
+  margin: 0;
+}
+.honor-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.honor-figure figcaption {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.95rem 0 0;
+}
+.honor-figure figcaption strong {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 550;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+}
+.honor-figure figcaption span {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
 .badge-row li {
   padding: 0.25rem 0;
   border-bottom: 1px solid var(--line);
@@ -488,6 +528,9 @@ h1 em {
   }
   .impact-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .career-sticky { position: sticky; top: 6rem; }
+  .honors-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
   .faq-layout {
     grid-template-columns: minmax(240px, 0.82fr) minmax(0, 1.18fr);
     gap: 2.4rem 3.4rem;
@@ -538,6 +581,7 @@ html[lang="ko"] h2,
 html[lang="ko"] h3,
 html[lang="ko"] .brand-name,
 html[lang="ko"] .faq-item summary,
-html[lang="ko"] .citation-rows h4 {
+html[lang="ko"] .citation-rows h4,
+html[lang="ko"] .honor-figure figcaption strong {
   font-family: "Noto Serif KR", var(--serif);
 }

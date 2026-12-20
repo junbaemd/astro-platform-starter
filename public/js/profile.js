@@ -40,6 +40,8 @@
     toggle.addEventListener("click", () => {
       const paused = marquee.classList.toggle("is-paused");
       toggle.textContent = paused ? toggle.dataset.play : toggle.dataset.pause;
+      const aria = paused ? toggle.dataset.playAria : toggle.dataset.pauseAria;
+      if (aria) toggle.setAttribute("aria-label", aria);
     });
   }
 

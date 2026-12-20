@@ -35,7 +35,7 @@ export function getJsonLd(locale: Locale) {
         name: "Junseok Bae, MD",
         alternateName: ["junspine.com", "배준석", "배준석 원장"],
         description: isKo
-          ? "배준석 원장(Junseok Bae, MD)의 공식 학술·임상 소개 사이트. 서울 우리들병원 내시경·최소침습 척추외과."
+          ? "배준석 원장(Junseok Bae, MD)의 공식 학술·임상 소개 사이트. 서울 우리들병원 내시경·최소침습 척추신경외과."
           : "Official academic and clinical profile of Junseok Bae, MD (배준석), endoscopic and minimally invasive spine surgeon at Wooridul Spine Hospital, Seoul.",
         inLanguage: ["en", "ko"],
         publisher: { "@id": PERSON_ID },
@@ -65,7 +65,7 @@ export function getJsonLd(locale: Locale) {
           ? [
               "명예원장, 서울 청담우리들병원",
               "국제팰로우십 공동디렉터, 우리들병원",
-              "내시경·최소침습 척추외과 전문의",
+              "내시경·최소침습 척추신경외과 전문의",
             ]
           : [
               "Honorary President, Wooridul Spine Hospital (Cheongdam, Seoul)",
@@ -75,7 +75,7 @@ export function getJsonLd(locale: Locale) {
         url: pageUrl,
         image: `${SITE_URL}/images/profile.jpg`,
         description: isKo
-          ? "배준석 원장(Junseok Bae, MD)은 서울에서 요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 하는 척추외과 의사입니다. 2023년부터 서울 청담우리들병원 명예원장이며, 2017년부터 2023년까지 병원장을 역임했습니다. 우리들병원 국제팰로우십 공동디렉터이며, Neurospine 편집장이고 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. ORCID 0000-0003-0042-7242."
+          ? "배준석(Junseok Bae, MD)은 서울에서 요추·흉추·경추(전방 및 후방) 내시경 감압술, 최소침습 척추수술, SRS 기준 정렬 목표를 적용하는 성인 척추변형 수술을 주력 분야로 다루는 척추신경외과 전문의입니다. 2023년부터 서울 청담우리들병원 명예원장이며, 2017년부터 2023년까지 병원장을 역임했습니다. 2014년부터 우리들병원 국제팰로우십 공동디렉터이며, 2020년부터 Neurospine 편집장이고 2026년 11월부터 European Spine Journal 내시경·최소침습 척추 분야 부편집장입니다. ORCID 0000-0003-0042-7242."
           : "Dr. Junseok Bae (배준석) is a spine surgeon based in Seoul, Republic of Korea, specializing in endoscopic lumbar, thoracic, and cervical (anterior and posterior) decompression, minimally invasive spine surgery, and adult spinal deformity surgery with SRS-based alignment goals. He is Honorary President of Wooridul Spine Hospital (Cheongdam, Seoul) since 2023 and served as President from 2017 to 2023. He is Co-Director of the Wooridul MISS Fellowship Program, Executive Editor of Neurospine, and Associate Editor of European Spine Journal (Endoscopy / Minimally Invasive Spine section, since November 2026). ORCID 0000-0003-0042-7242.",
         nationality: "Republic of Korea",
         knowsLanguage: ["ko", "en"],
@@ -171,7 +171,7 @@ export function getJsonLd(locale: Locale) {
         hasOccupation: [
           {
             "@type": "Occupation",
-            name: isKo ? "척추외과 의사" : "Spine Surgeon",
+            name: isKo ? "척추신경외과 전문의" : "Spine Surgeon",
             occupationLocation: {
               "@type": "Country",
               name: "Republic of Korea",
@@ -202,7 +202,7 @@ export function getJsonLd(locale: Locale) {
               "내시경 흉추 감압술",
               "전방 내시경 경추 감압술",
               "후방 내시경 경추 감압술",
-              "항법 보조 흉추 내시경(TETD)",
+              "내비게이션 보조 흉추 내시경(TETD)",
               "최소침습 척추수술",
               "성인 척추변형 수술",
               "시상면 균형과 정렬 목표",
@@ -262,7 +262,7 @@ export function getJsonLd(locale: Locale) {
         name: isKo ? "내시경 흉추 감압술" : "Endoscopic Thoracic Decompression",
         bodyLocation: isKo ? "흉추" : "Thoracic spine",
         howPerformed: isKo
-          ? "단일문 또는 양방향 추간공 접근으로 흉추 척추관 또는 추간공 협착을 감압하며, 항법 장치(TETD)를 함께 쓰는 경우가 많습니다."
+          ? "단일문 또는 양방향 추간공 접근으로 흉추 척추관 또는 추간공 협착을 감압하며, 내비게이션(TETD)을 함께 쓰는 경우가 많습니다."
           : "Endoscopic decompression of thoracic spinal canal or foraminal stenosis using uniportal or biportal transforaminal approaches, often with navigation (TETD).",
         procedureType: isKo ? "내시경 척추수술" : "Endoscopic spine surgery",
       },
@@ -274,7 +274,7 @@ export function getJsonLd(locale: Locale) {
           : "Anterior Endoscopic Cervical Decompression",
         bodyLocation: isKo ? "경추" : "Cervical spine",
         howPerformed: isKo
-          ? "최소침습 전방 경부 통로를 통해 경추 추간판 탈출 또는 추간공 협착을 감압합니다."
+          ? "최소침습 전방 경부 통로를 통해 경추 추간판 탈출증 또는 추간공 협착을 감압합니다."
           : "Anterior endoscopic decompression of cervical disc herniation or foraminal stenosis through minimally invasive anterior neck portals.",
         procedureType: isKo
           ? "내시경 경추 수술"
@@ -302,7 +302,7 @@ export function getJsonLd(locale: Locale) {
           : "Minimally Invasive and Hybrid Adult Spinal Deformity Surgery",
         bodyLocation: isKo ? "흉요추" : "Thoracolumbar spine",
         howPerformed: isKo
-          ? "선택된 성인 척추변형에서 최소침습 또는 하이브리드 고정을 사용하며, SRS 기준 정렬 목표와 PJK/PJF 위험을 함께 계획합니다."
+          ? "적응증에 해당하는 성인 척추변형에서 최소침습 또는 하이브리드 고정을 사용하며, SRS 기준 정렬 목표와 PJK/PJF 위험을 함께 계획합니다."
           : "Selected adult spinal deformity is treated with minimally invasive or hybrid constructs, planned against SRS-based alignment goals and PJK/PJF risk.",
         procedureType: isKo
           ? "최소침습 척추수술"

@@ -8,8 +8,6 @@ interface Props {
 const { copy } = Astro.props;
 ---
 
-<div class="read-progress" data-progress aria-hidden="true"></div>
-
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href={copy.homeHref}>
@@ -48,11 +46,9 @@ const { copy } = Astro.props;
             <li aria-current="page">{copy.breadcrumbCurrent}</li>
           </ol>
         </nav>
-        <p class="eyebrow">{copy.eyebrow}</p>
-        <h1>
-          {copy.heading}
-          <em>{copy.headingAlt}</em>
-        </h1>
+        <p class="hero-kicker">{copy.eyebrow}</p>
+        <h1>{copy.heading}</h1>
+        <p class="hero-identity">{copy.headingAlt}</p>
         <p class="hero-lead">{copy.lead}</p>
       </div>
     </section>
@@ -137,11 +133,14 @@ const { copy } = Astro.props;
   <div class="footer-inner">
     <p>{copy.footerNote}</p>
     <p>{copy.footerContact}</p>
-    <p>
-      <a href={copy.homeHref}>{copy.homeLabel}</a>
-      {" · "}
-      <a href="/llms.txt">llms.txt</a>
-    </p>
+    <ul class="footer-links">
+      <li>
+        <a href={copy.homeHref}>{copy.homeLabel}</a>
+      </li>
+      <li>
+        <a href="/llms.txt">llms.txt</a>
+      </li>
+    </ul>
   </div>
 </footer>
 

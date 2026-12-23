@@ -180,18 +180,18 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
       { year: "2020–", title: "Executive Editor, Neurospine" },
       {
         year: "2022",
-        title: "Chair, AO Spine Davos Course · The Parviz Kambin Award",
+        title: "Chair, AO Spine Davos Course, The Parviz Kambin Award",
       },
       {
         year: "2023–",
         title:
-          "Honorary President, Wooridul Spine Hospital · Shinbi Academic Award (KSNS)",
+          "Honorary President, Wooridul Spine Hospital, Shinbi Academic Award (KSNS)",
       },
       { year: "2026–", title: "Associate Editor, European Spine Journal" },
       {
         year: "2026",
         title:
-          "WSC Best Paper Award · 1st World Spinoscopy Congress & 25th KOMISS Symposium",
+          "WSC Best Paper Award, 1st World Spinoscopy Congress and 25th KOMISS Symposium",
       },
     ],
     badges: [
@@ -412,17 +412,17 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
       { year: "2016", title: "SMISS 최우수 논문상, 라스베이거스" },
       { year: "2017–2023", title: "전 병원장, 서울 청담우리들병원" },
       { year: "2020–", title: "Neurospine 편집위원" },
-      { year: "2022", title: "AO Spine Davos Course 좌장 · 파비즈 캄빈상" },
+      { year: "2022", title: "AO Spine Davos Course 좌장, 파비즈 캄빈상" },
       {
         year: "2023–",
         title:
-          "명예원장, 서울 청담우리들병원 · 신비학술상 (대한척추신경외과학회)",
+          "명예원장, 서울 청담우리들병원, 신비학술상 (대한척추신경외과학회)",
       },
       { year: "2026–", title: "European Spine Journal 부편집위원" },
       {
         year: "2026",
         title:
-          "WSC 최우수 논문상 · 제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄",
+          "WSC 최우수 논문상, 제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄",
       },
     ],
     badges: [
@@ -498,7 +498,7 @@ export const editorialCopy: Record<Locale, EditorialCopy> = {
     honorsTitle: "주요 수상",
     honors: [
       "파비즈 캄빈상(PASMISS, 2022)",
-      "WSC 최우수 논문상 (제1회 World Spinoscopy Congress · 제25회 KOMISS 심포지엄, 2026)",
+      "WSC 최우수 논문상 (제1회 World Spinoscopy Congress 및 제25회 KOMISS 심포지엄, 2026)",
       "전내시경 척추수술 5,000례 이상 달성 기념 트로피 (joimax)",
       "신비학술상 (대한척추신경외과학회, 2023)",
       "SMISS 최우수 논문상(2016)",

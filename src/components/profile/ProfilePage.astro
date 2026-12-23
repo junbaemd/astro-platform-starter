@@ -10,11 +10,9 @@ interface Props {
 const { locale } = Astro.props;
 const copy = profileCopy[locale];
 const editorial = editorialCopy[locale];
-const eyebrow =
-  locale === "ko" ? "내시경 척추외과 · 서울" : "Endoscopic Spine Surgeon · Seoul";
+const affiliationsLabel =
+  locale === "ko" ? "소속 및 학술지" : "Affiliations and journals";
 ---
-
-<div class="read-progress" data-progress aria-hidden="true"></div>
 
 <header class="site-header">
   <div class="header-inner">
@@ -48,12 +46,10 @@ const eyebrow =
   <article>
     <section class="hero">
       <div class="page-inner hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">{eyebrow}</p>
-          <h1>
-            {copy.heroName}
-            <em>{copy.heroIdentity}</em>
-          </h1>
+        <div class="hero-copy">
+          <p class="hero-kicker">{copy.heroKicker}</p>
+          <h1>{copy.heroName}</h1>
+          <p class="hero-identity">{copy.heroIdentity}</p>
           <p class="hero-alt">{copy.heroNameAlt}</p>
           <p class="hero-lead">{copy.heroLead}</p>
           <ul class="role-pills">
@@ -71,7 +67,7 @@ const eyebrow =
             }
           </ul>
         </div>
-        <figure class="portrait-stage reveal">
+        <figure class="portrait-stage">
           <picture>
             <source srcset="/images/profile.webp" type="image/webp" />
             <img
@@ -87,7 +83,7 @@ const eyebrow =
         {
           editorial.impact.map((item) => (
             <div class="impact-item">
-              <strong data-count={item.value}>{item.value}</strong>
+              <strong>{item.value}</strong>
               <span>{item.label}</span>
             </div>
           ))
@@ -95,38 +91,25 @@ const eyebrow =
       </div>
     </section>
 
-    <section class="marquee" aria-label={locale === "ko" ? "소속 및 학술지" : "Affiliations and journals"}>
-      <div class="marquee-track" data-marquee>
-        {
-          [...editorial.marquee, ...editorial.marquee].map((item) => (
-            <span>{item}</span>
-          ))
-        }
+    <section class="affiliations" aria-label={affiliationsLabel}>
+      <div class="page-inner">
+        <p class="affiliations-label">{affiliationsLabel}</p>
+        <ul class="affiliations-list">
+          {editorial.marquee.map((item) => <li>{item}</li>)}
+        </ul>
       </div>
-      <button
-        class="marquee-toggle"
-        type="button"
-        data-marquee-toggle
-        data-pause={editorial.marqueePause}
-        data-play={editorial.marqueePlay}
-        data-pause-aria={editorial.marqueePauseAria}
-        data-play-aria={editorial.marqueePlayAria}
-        aria-label={editorial.marqueePauseAria}
-      >
-        {editorial.marqueePause}
-      </button>
     </section>
 
     <section class="section section-ivory" id="who">
       <div class="page-inner about-grid">
-        <div class="reveal">
+        <div>
           <h2>{copy.whoTitle}</h2>
           <p class="section-summary">{copy.whoSummary}</p>
           <div class="prose">
             {copy.whoBody.map((paragraph) => <p>{paragraph}</p>)}
           </div>
         </div>
-        <dl class="fact-index reveal">
+        <dl class="fact-index">
           {
             copy.facts.map((fact) => (
               <div>
@@ -205,18 +188,17 @@ const eyebrow =
 
     <section class="section section-ivory" id="career">
       <div class="page-inner career-grid">
-        <div class="career-sticky reveal">
+        <div class="career-sticky">
           <h2>{editorial.careerTitle}</h2>
           <p class="section-summary">{editorial.careerSummary}</p>
           <ul class="badge-row">
             {editorial.badges.map((badge) => <li>{badge}</li>)}
           </ul>
         </div>
-        <ol class="timeline" data-timeline>
-          <span class="timeline-line" data-timeline-line></span>
+        <ol class="timeline">
           {
             editorial.timeline.map((item) => (
-              <li class="reveal">
+              <li>
                 <span>{item.year}</span>
                 <p>{item.title}</p>
               </li>
@@ -228,7 +210,7 @@ const eyebrow =
         <div class="honors-gallery">
           {
             editorial.honorVisuals.map((item) => (
-              <figure class="honor-figure reveal">
+              <figure class="honor-figure">
                 <img
                   src={item.src}
                   alt={item.alt}
@@ -254,7 +236,7 @@ const eyebrow =
         <ol class="editorial-rows">
           {
             editorial.textbooks.map((item) => (
-              <li class="reveal">
+              <li>
                 <span>{item.year}</span>
                 <div>
                   <h3>{item.title}</h3>
@@ -270,7 +252,7 @@ const eyebrow =
         <ol class="editorial-rows">
           {
             editorial.papers.map((item) => (
-              <li class="reveal">
+              <li>
                 <span>{item.year}</span>
                 <div>
                   <h3>{item.title}</h3>
@@ -330,11 +312,14 @@ const eyebrow =
   <div class="footer-inner">
     <p>{copy.footerNote}</p>
     <p>{copy.footerContact}</p>
-    <p>
-      <a href={copy.languageSwitchHref}>{copy.languageSwitchLabel}</a>
-      {" · "}
-      <a href="/llms.txt">llms.txt</a>
-    </p>
+    <ul class="footer-links">
+      <li>
+        <a href={copy.languageSwitchHref}>{copy.languageSwitchLabel}</a>
+      </li>
+      <li>
+        <a href="/llms.txt">llms.txt</a>
+      </li>
+    </ul>
   </div>
 </footer>
 

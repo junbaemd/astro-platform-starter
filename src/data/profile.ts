@@ -130,11 +130,11 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       { href: "#publications", label: "Publications" },
       { href: "#faq", label: "FAQ" },
     ],
-    heroKicker: "Seoul · Wooridul Spine Hospital",
+    heroKicker: "Seoul, Wooridul Spine Hospital",
     heroName: "Junseok Bae, MD",
     heroNameAlt: "배준석",
     heroIdentity:
-      "Endoscopic and minimally invasive spine surgeon · Adult spinal deformity",
+      "Endoscopic and minimally invasive spine surgeon, adult spinal deformity",
     heroLead:
       "Junseok Bae, MD (배준석) is a spine surgeon in Seoul specializing in endoscopic lumbar, thoracic, and cervical decompression, minimally invasive spine surgery, and adult spinal deformity surgery. He is Honorary President of Wooridul Spine Hospital (Cheongdam, Seoul).",
     heroCredentials: [
@@ -366,7 +366,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         title:
           "Development and Validation of an Online Calculator to Predict Proximal Junctional Kyphosis After Adult Spinal Deformity Surgery Using Machine Learning",
-        meta: "Neurospine, 2023 · DOI: 10.14245/ns.2342434.217",
+        meta: "Neurospine, 2023, DOI: 10.14245/ns.2342434.217",
         summary:
           "Builds an individualized PJK risk calculator from adult spinal deformity data, integrating preoperative SRS-Schwab parameters and surgical factors.",
         href: pjkPubmedUrl,
@@ -482,10 +482,10 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       { href: "#publications", label: "논문·교과서" },
       { href: "#faq", label: "FAQ" },
     ],
-    heroKicker: "서울 · 우리들병원",
+    heroKicker: "서울, 우리들병원",
     heroName: "배준석",
     heroNameAlt: "Junseok Bae, MD",
-    heroIdentity: "내시경·최소침습 척추수술 · 성인 척추변형",
+    heroIdentity: "내시경·최소침습 척추수술, 성인 척추변형",
     heroLead:
       "서울 청담우리들병원 명예원장입니다. 요추·흉추·경추 내시경 감압술, 최소침습 척추수술, 성인 척추변형 수술을 전문으로 하는 척추신경외과 전문의입니다.",
     heroCredentials: [
@@ -713,7 +713,7 @@ export const profileCopy: Record<Locale, ProfileCopy> = {
       {
         title:
           "Development and Validation of an Online Calculator to Predict Proximal Junctional Kyphosis After Adult Spinal Deformity Surgery Using Machine Learning",
-        meta: "Neurospine, 2023 · DOI: 10.14245/ns.2342434.217",
+        meta: "Neurospine, 2023, DOI: 10.14245/ns.2342434.217",
         summary:
           "성인 척추변형 자료로 개인별 PJK 위험 계산기를 구축하고, 수술 전 SRS-Schwab 지표와 수술 요인을 반영합니다.",
         href: pjkPubmedUrl,

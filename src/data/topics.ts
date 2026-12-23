@@ -234,7 +234,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
       pageDescription:
         "Anterior and posterior endoscopic cervical decompression (AECD and PECD) with Dr. Junseok Bae, Honorary President of Wooridul Spine Hospital, Seoul.",
       breadcrumbCurrent: "Endoscopic cervical spine surgery",
-      eyebrow: "Clinical topic · Cervical spine",
+      eyebrow: "Clinical topic, cervical spine",
       heading: "Endoscopic cervical spine surgery",
       headingAlt: "Anterior and posterior endoscopic cervical decompression",
       lead: "Endoscopic cervical spine surgery uses anterior endoscopic cervical decompression (AECD) or posterior endoscopic cervical decompression (PECD) to treat selected disc and foraminal compression while aiming to preserve motion.",
@@ -275,7 +275,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
         },
         {
           title: "Endoscopic Procedures on the Spine, 2nd ed.",
-          meta: "Springer, 2023 · edited textbook",
+          meta: "Springer, 2023, edited textbook",
         },
         {
           title: "Benzel's Spine Surgery, 5th edition",
@@ -341,7 +341,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
       pageDescription:
         "Endoscopic thoracic decompression and thoracic discectomy, including navigation-assisted TETD, with Dr. Junseok Bae at Wooridul Spine Hospital, Seoul.",
       breadcrumbCurrent: "Endoscopic thoracic spine surgery",
-      eyebrow: "Clinical topic · Thoracic spine",
+      eyebrow: "Clinical topic, thoracic spine",
       heading: "Endoscopic thoracic spine surgery",
       headingAlt: "Endoscopic thoracic decompression and thoracic discectomy",
       lead: "Endoscopic thoracic spine surgery decompresses selected thoracic disc herniation, canal stenosis, or foraminal stenosis through uniportal or biportal transforaminal approaches, often with navigation (TETD).",
@@ -392,7 +392,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
         },
         {
           title: "Minimally Invasive Thoracic Spine Surgery",
-          meta: "Springer, 2020 · edited textbook",
+          meta: "Springer, 2020, edited textbook",
         },
       ],
       faqTitle: "Questions about endoscopic thoracic surgery",
@@ -445,7 +445,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
       pageDescription:
         "Endoscopic lumbar discectomy and decompression, including recurrent disc herniation, with Dr. Junseok Bae at Wooridul Spine Hospital, Seoul.",
       breadcrumbCurrent: "Endoscopic lumbar spine surgery",
-      eyebrow: "Clinical topic · Lumbar spine",
+      eyebrow: "Clinical topic, lumbar spine",
       heading: "Endoscopic lumbar spine surgery",
       headingAlt: "Endoscopic lumbar discectomy and decompression",
       lead: "Endoscopic lumbar spine surgery removes herniated lumbar disc material or decompresses stenosis through small portals, usually by a transforaminal or interlaminar approach, while limiting tissue disruption.",
@@ -486,11 +486,11 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
         },
         {
           title: "Transforaminal Endoscopy for Lumbar Spine",
-          meta: "Springer, 2023 · edited textbook",
+          meta: "Springer, 2023, edited textbook",
         },
         {
           title: "Endoscopic Procedures on the Spine, 2nd ed.",
-          meta: "Springer, 2023 · edited textbook",
+          meta: "Springer, 2023, edited textbook",
         },
       ],
       faqTitle: "Questions about endoscopic lumbar surgery",
@@ -542,7 +542,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
       pageDescription:
         "Minimally invasive and hybrid adult spinal deformity surgery with SRS-based alignment goals, with Dr. Junseok Bae at Wooridul Spine Hospital, Seoul.",
       breadcrumbCurrent: "Adult spinal deformity surgery",
-      eyebrow: "Clinical topic · Adult spinal deformity",
+      eyebrow: "Clinical topic, adult spinal deformity",
       heading: "Adult spinal deformity surgery",
       headingAlt: "Minimally invasive and hybrid reconstruction",
       lead: "Adult spinal deformity surgery in this practice uses minimally invasive or hybrid constructs for selected coronal and sagittal imbalance, planned against SRS-based alignment goals and PJK/PJF risk.",
@@ -587,7 +587,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
         },
         {
           title: "Ligament Reconstruction for Spine",
-          meta: "Springer Singapore, 2026 · edited textbook",
+          meta: "Springer Singapore, 2026, edited textbook",
         },
       ],
       faqTitle: "Questions about adult spinal deformity surgery",
@@ -641,7 +641,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
       pageDescription:
         "배준석 원장(Junseok Bae, MD)의 전방·후방 내시경 경추 감압술(AECD·PECD) 안내입니다. 서울 청담우리들병원 명예원장입니다.",
       breadcrumbCurrent: "내시경 경추 수술",
-      eyebrow: "임상 주제 · 경추",
+      eyebrow: "임상 주제, 경추",
       heading: "내시경 경추 수술",
       headingAlt: "전방 및 후방 내시경 경추 감압술",
       lead: "내시경 경추 수술은 전방 내시경 경추 감압술(AECD) 또는 후방 내시경 경추 감압술(PECD)로, 운동 분절 보존이 적절한 추간판·추간공 압박을 다룹니다.",
@@ -682,7 +682,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
         },
         {
           title: "Endoscopic Procedures on the Spine, 2nd ed.",
-          meta: "Springer, 2023 · 편저 교과서",
+          meta: "Springer, 2023, 편저 교과서",
         },
         {
           title: "Benzel's Spine Surgery, 5th edition",
@@ -742,7 +742,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
       pageDescription:
         "배준석 원장(Junseok Bae, MD)의 내시경 흉추 감압술과 흉추 추간판절제술 안내입니다. 내비게이션 보조 TETD를 포함합니다.",
       breadcrumbCurrent: "내시경 흉추 수술",
-      eyebrow: "임상 주제 · 흉추",
+      eyebrow: "임상 주제, 흉추",
       heading: "내시경 흉추 수술",
       headingAlt: "내시경 흉추 감압술 및 흉추 추간판절제술",
       lead: "내시경 흉추 수술은 단일문 또는 양방향 추간공 접근으로 흉추 추간판 탈출증, 척추관 협착, 추간공 협착을 감압하며, 내비게이션(TETD)을 함께 쓰는 경우가 많습니다.",
@@ -793,7 +793,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
         },
         {
           title: "Minimally Invasive Thoracic Spine Surgery",
-          meta: "Springer, 2020 · 편저 교과서",
+          meta: "Springer, 2020, 편저 교과서",
         },
       ],
       faqTitle: "내시경 흉추 수술 질문",
@@ -841,7 +841,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
       pageDescription:
         "배준석 원장(Junseok Bae, MD)의 내시경 요추 추간판절제술과 감압술 안내입니다. 재발성 요추 추간판 탈출증을 포함합니다.",
       breadcrumbCurrent: "내시경 요추 수술",
-      eyebrow: "임상 주제 · 요추",
+      eyebrow: "임상 주제, 요추",
       heading: "내시경 요추 수술",
       headingAlt: "내시경 요추 추간판절제술 및 감압술",
       lead: "내시경 요추 수술은 작은 통로를 통해 탈출된 요추 추간판을 제거하거나 협착을 감압하는 최소침습 수술이며, 보통 추간공 또는 추궁간 접근을 사용합니다.",
@@ -882,11 +882,11 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
         },
         {
           title: "Transforaminal Endoscopy for Lumbar Spine",
-          meta: "Springer, 2023 · 편저 교과서",
+          meta: "Springer, 2023, 편저 교과서",
         },
         {
           title: "Endoscopic Procedures on the Spine, 2nd ed.",
-          meta: "Springer, 2023 · 편저 교과서",
+          meta: "Springer, 2023, 편저 교과서",
         },
       ],
       faqTitle: "내시경 요추 수술 질문",
@@ -934,7 +934,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
       pageDescription:
         "배준석 원장(Junseok Bae, MD)의 최소침습·하이브리드 성인 척추변형 수술 안내입니다. SRS 기준 정렬 목표를 적용합니다.",
       breadcrumbCurrent: "성인 척추변형 수술",
-      eyebrow: "임상 주제 · 성인 척추변형",
+      eyebrow: "임상 주제, 성인 척추변형",
       heading: "성인 척추변형 수술",
       headingAlt: "최소침습 및 하이브리드 재건",
       lead: "이 진료의 성인 척추변형 수술은 병변 특성에 맞춘 관상면·시상면 불균형에 최소침습 또는 하이브리드 고정을 사용하며, SRS 기준 정렬 목표와 PJK/PJF 위험을 함께 계획합니다.",
@@ -979,7 +979,7 @@ export const topicCopy: Record<Locale, Record<TopicSlug, TopicCopy>> = {
         },
         {
           title: "Ligament Reconstruction for Spine",
-          meta: "Springer Singapore, 2026 · 편저 교과서",
+          meta: "Springer Singapore, 2026, 편저 교과서",
         },
       ],
       faqTitle: "성인 척추변형 수술 질문",
